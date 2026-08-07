@@ -1,13 +1,18 @@
 // 載入 express 並建構應用程式伺服器
 const express = require('express');
+const routes = require('./routes');
+
 const app = express();
+//設定 port
+const port = process.env.PORT || 3000
 
-// 設定首頁路由
-app.get('/', (req, res) => {
-  res.send('hello world')
-})
+//設定路由
+app.use(routes)
 
-// 設定 port 3000
-app.listen(3000, () => {
-  console.log('App is running on http://localhost:3000')
-})
+// 啟動伺服器
+app.listen(port, () => {
+  console.info(`App is running on port ${port}`)
+});
+
+// 匯出路由器
+module.exports = app
