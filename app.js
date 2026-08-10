@@ -1,13 +1,22 @@
 // 載入 express 並建構應用程式伺服器
 const express = require('express');
 const routes = require('./routes');
-
+// 使用了新版的express-handlebars
+const { engine } = require('express-handlebars');
 const app = express();
 //設定 port
 const port = process.env.PORT || 3000
+// 註冊 Handlebars 樣板引擎，並指定副檔名為 .hbs
+app.engine('hbs', engine({ extname: '.hbs' }));
+// 設定使用 Handlebars 做為樣板引擎
+app.set('view engine', 'hbs');
+
+// setting static files 靜態檔案設定要放在路由之前
+app.use(express.static('public'));
 
 //設定路由
 app.use(routes)
+
 
 // 啟動伺服器
 app.listen(port, () => {
