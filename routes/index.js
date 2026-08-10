@@ -2,12 +2,13 @@
 const express = require('express');
 const router = express.Router();
 //新增，載入 controller
-const indexController = require('../controllers/index-controller')
+const homeController = require('../controllers/home-controller')
+
+
+
 //首頁
-router.get('/index', indexController.getIndex)
-router.use('/', (req, res) => {
-  res.redirect('/index')
-});
+router.get('/', homeController.getHome);
+
 
 
 // 匯出路由器
