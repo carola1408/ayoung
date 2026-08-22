@@ -9,7 +9,7 @@ module.exports = {
         primaryKey: true,
         type: Sequelize.INTEGER
       },
-      userId: {
+      user_id: { // 建議改成 user_id
         type: Sequelize.INTEGER,
         allowNull: false,
         references: {
@@ -43,12 +43,11 @@ module.exports = {
         type: Sequelize.DATE
       }
     });
-    // 在建立完表之後加索引
-    await queryInterface.addIndex('Addresses', ['userId']);
+
   },
+
   async down(queryInterface, Sequelize) {
-    // 先移除索引，再刪表
-    await queryInterface.removeIndex('Addresses', ['userId']);
+    // 建議只 dropTable，不要手動移除索引，避免外鍵衝突
     await queryInterface.dropTable('Addresses');
   }
 };
