@@ -10,7 +10,8 @@ module.exports = (sequelize, DataTypes) => {
      * The `models/index` file will call this method automatically.
      */
     static associate(models) {
-      // define association here
+      // 一筆付款紀錄屬於一筆訂單
+      models.Payments.belongsTo(models.OrderDetails, { foreignKey: 'order_id', as: 'order' });
     }
   }
   Payments.init({
@@ -22,6 +23,7 @@ module.exports = (sequelize, DataTypes) => {
   }, {
     sequelize,
     modelName: 'Payments',
+    tableName: 'payments'
   });
   return Payments;
 };

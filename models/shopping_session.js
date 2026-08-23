@@ -3,22 +3,24 @@ const {
   Model
 } = require('sequelize');
 module.exports = (sequelize, DataTypes) => {
-  class Shopping_session extends Model {
+  class ShoppingSession extends Model {
     /**
      * Helper method for defining associations.
      * This method is not a part of Sequelize lifecycle.
      * The `models/index` file will call this method automatically.
      */
     static associate(models) {
-      // define association here
+      // 一筆交易屬於某個使用者
+      models.ShoppingSession.belongsTo(models.User, { foreignKey: 'user_id', as: 'user' })
     }
   }
-  Shopping_session.init({
+  ShoppingSession.init({
     user_id: DataTypes.INTEGER,
     total: DataTypes.DECIMAL
   }, {
     sequelize,
-    modelName: 'Shopping_session',
+    modelName: 'ShoppingSession',
+    tableName: 'shopping_session'
   });
-  return Shopping_session;
+  return ShoppingSession;
 };
