@@ -3,11 +3,15 @@ const express = require('express');
 const routes = require('./routes');
 // 使用了新版的express-handlebars
 const { engine } = require('express-handlebars');
+const DB = require('./config/mongoose');
 const app = express();
+// 啟動時呼叫連線
+DB();
+
 //設定 port
 const port = process.env.PORT || 3000;
 
-const db = require('./models')
+
 // 註冊 Handlebars 樣板引擎，並指定副檔名為 .hbs
 app.engine('hbs', engine({ extname: '.hbs' }));
 // 設定使用 Handlebars 做為樣板引擎

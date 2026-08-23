@@ -15,9 +15,14 @@
   "dependencies": {
     "express": "^5.2.1",
     "express-handlebars": "^9.0.1",
+    "mongoose": "^9.9.3",
     "mysql2": "^3.23.3",
+    "node-cron": "^4.6.0",
     "normalize.css": "^8.0.1",
     "sequelize": "^6.37.8",
     "sequelize-cli": "^6.6.5"
+  },
+  "devDependencies": {
+    "dotenv": "^17.4.2"
   }
 }
