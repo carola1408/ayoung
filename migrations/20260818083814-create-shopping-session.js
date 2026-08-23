@@ -2,7 +2,7 @@
 /** @type {import('sequelize-cli').Migration} */
 module.exports = {
   async up(queryInterface, Sequelize) {
-    await queryInterface.createTable('Shopping_sessions', {
+    await queryInterface.createTable('shopping_sessions', {
       id: {
         allowNull: false,
         autoIncrement: true,
