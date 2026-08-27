@@ -3,10 +3,10 @@ const express = require('express');
 const routes = require('./routes');
 // 使用了新版的express-handlebars
 const { engine } = require('express-handlebars');
-const DB = require('./config/mongoose');
+const db = require('./config/mongoose');
 const app = express();
 // 啟動時呼叫連線
-DB();
+db();
 
 //設定 port
 const port = process.env.PORT || 3000;
