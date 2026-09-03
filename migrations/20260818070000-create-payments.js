@@ -12,7 +12,7 @@ module.exports = {
       order_id: {
         type: Sequelize.INTEGER,
         references: {
-          model: 'Order_details',
+          model: 'order_details',
           key: 'id'
         },
         onDelete: 'CASCADE'
@@ -45,6 +45,6 @@ module.exports = {
 
   },
   async down(queryInterface, Sequelize) {
-    await queryInterface.dropTable('Payments');
+    await queryInterface.dropTable('payments');
   }
 };

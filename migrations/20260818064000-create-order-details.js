@@ -13,7 +13,7 @@ module.exports = {
         type: Sequelize.INTEGER,
         allowNull: false,
         references: {
-          model: 'Users',
+          model: 'users',
           key: 'id'
         },
         onDelete: 'CASCADE'
@@ -21,14 +21,6 @@ module.exports = {
       total: {
         type: Sequelize.DECIMAL(10, 2),
         allowNull: false
-      },
-      address_id: {
-        type: Sequelize.INTEGER,
-        references: {
-          model: 'Addresses',
-          key: 'id'
-        },
-        onDelete: 'CASCADE'
       },
       createdAt: {
         allowNull: false,
@@ -41,6 +33,6 @@ module.exports = {
     });
   },
   async down(queryInterface, Sequelize) {
-    await queryInterface.dropTable('Order_details');
+    await queryInterface.dropTable('order_details');
   }
 };

@@ -12,19 +12,15 @@ module.exports = {
       order_id: {
         type: Sequelize.INTEGER,
         references: {
-          model: 'Order_details',
+          model: 'order_details',
           key: 'id'
         },
         onDelete: 'CASCADE'
       },
-      // product_id: {
-      //   type: Sequelize.INTEGER,
-      //   references: {
-      //     model: 'Products',
-      //     key: 'id'
-      //   },
-      //   onDelete: 'CASCADE'
-      // },
+      product_id: {
+        type: Sequelize.STRING,
+        allowNull: false
+      },
       quantity: {
         type: Sequelize.INTEGER,
         allowNull: false,
@@ -42,6 +38,6 @@ module.exports = {
     });
   },
   async down(queryInterface, Sequelize) {
-    await queryInterface.dropTable('Order_items');
+    await queryInterface.dropTable('order_items');
   }
 };

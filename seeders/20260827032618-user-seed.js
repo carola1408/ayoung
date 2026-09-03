@@ -11,7 +11,7 @@ const SEED_USER = {
 }
 module.exports = {
   async up(queryInterface, Sequelize) {
-    await queryInterface.bulkInsert('Users', [{
+    await queryInterface.bulkInsert('users', [{
       name: SEED_USER.name,
       email: SEED_USER.email,
       password: bcrypt.hashSync(SEED_USER.password, bcrypt.genSaltSync(10)),
@@ -23,6 +23,6 @@ module.exports = {
   },
 
   async down(queryInterface, Sequelize) {
-    await queryInterface.bulkDelete('Users', { email: SEED_USER.email }, {})
+    await queryInterface.bulkDelete('users', { email: SEED_USER.email }, {})
   }
 };

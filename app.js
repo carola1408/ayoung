@@ -5,8 +5,7 @@ const routes = require('./routes');
 const { engine } = require('express-handlebars');
 const db = require('./config/mongoose');
 const app = express();
-// 啟動時呼叫連線
-db();
+
 
 //設定 port
 const port = process.env.PORT || 3000;

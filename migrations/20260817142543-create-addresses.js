@@ -13,7 +13,7 @@ module.exports = {
         type: Sequelize.INTEGER,
         allowNull: false,
         references: {
-          model: 'Users',
+          model: 'users',
           key: 'id'
         },
         onDelete: 'CASCADE'
@@ -48,6 +48,6 @@ module.exports = {
 
   async down(queryInterface, Sequelize) {
     // 建議只 dropTable，不要手動移除索引，避免外鍵衝突
-    await queryInterface.dropTable('Addresses');
+    await queryInterface.dropTable('addresses');
   }
 };
