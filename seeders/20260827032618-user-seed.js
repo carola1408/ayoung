@@ -2,27 +2,35 @@
 // bcryptjs
 const bcrypt = require('bcryptjs');
 /** @type {import('sequelize-cli').Migration} */
-const SEED_USER = {
-  name: 'lingorm',
+const SEED_USERS = [{
+  name: 'Lingorm',
   email: 'lingorm@test.com',
   password: '1127',
   phone: '0988051127',
   role: 'user'
+},
+{
+  name: 'LoLo',
+  email: 'lolo@test.com',
+  password: '0915',
+  phone: '0988091127',
+  role: 'admin'
+
 }
+]
 module.exports = {
   async up(queryInterface, Sequelize) {
-    await queryInterface.bulkInsert('users', [{
-      name: SEED_USER.name,
-      email: SEED_USER.email,
-      password: bcrypt.hashSync(SEED_USER.password, bcrypt.genSaltSync(10)),
-      phone: SEED_USER.phone,
-      role: SEED_USER.role,
+    const usersWithHash = SEED_USERS.map(user => ({
+      ...user,
+      password: bcrypt.hashSync(user.password, bcrypt.genSaltSync(10)),
       createdAt: new Date(),
       updatedAt: new Date()
-    }], {});
+    }));
+    await queryInterface.bulkInsert('users', usersWithHash, {});
+
   },
 
   async down(queryInterface, Sequelize) {
-    await queryInterface.bulkDelete('users', { email: SEED_USER.email }, {})
+    await queryInterface.bulkDelete('users', { email: SEED_USERS.map(user => user.email) }, {});
   }
 };
