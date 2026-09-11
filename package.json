@@ -9,7 +9,8 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "seed:products": "node mongo-seeders/productsSeeder.js",
     "seed:categories": "node mongo-seeders/categoriesSeeder.js",
-    "seed:cart": "node mongo-seeders/cartSeeder.js"
+    "seed:cart": "node mongo-seeders/cartSeeder.js",
+    "seed:discount": "node mongo-seeders/discountsSeeder.js"
   },
   "keywords": [],
   "author": "",

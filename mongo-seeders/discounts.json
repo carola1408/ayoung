@@ -1,0 +1,23 @@
+{
+  "results": [
+    {
+      "name": "滿 2000 折 200",
+      "type": "fixed",
+      "value": 200,
+      "minAmount": 2000,
+      "active": true,
+      "startDate": "2026-09-11T00:00:00",
+      "endDate": "2026-09-30T23:59:59"
+    },
+    {
+      "name": "滿 490 元免運",
+      "type": "free_shipping",
+      "minAmount": 490,
+      "regionLimit": [
+        "台灣本島",
+        "離島"
+      ],
+      "active": true
+    }
+  ]
+}
