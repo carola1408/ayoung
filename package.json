@@ -7,8 +7,9 @@
     "start": "node app.js",
     "dev": "nodemon app.js",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "seed": "node seeders/productSeeder.js",
-    "seed:categories": "node mongo-seeders/categoriesSeeder.js"
+    "seed:products": "node mongo-seeders/productsSeeder.js",
+    "seed:categories": "node mongo-seeders/categoriesSeeder.js",
+    "seed:cart": "node mongo-seeders/cartSeeder.js"
   },
   "keywords": [],
   "author": "",
