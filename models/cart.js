@@ -3,7 +3,7 @@ const mongoose = require('mongoose');
 const Schema = mongoose.Schema;
 const cartItemSchema = require('./cartItem')
 const cartSchema = new Schema({
-  user_id: {
+  userId: {
     type: Number,
     required: true
   },
@@ -12,7 +12,7 @@ const cartSchema = new Schema({
     type: Date,
     default: null
   }
-}, { timestamps: true },);
+}, { timestamps: true });
 // 幫 整個購物車 (Cart) 自動算出「總金額」
 cartSchema.virtual('totalPrice').get(function () {
   return this.items.reduce((sum, item) => sum + item.price * item.quantity, 0);

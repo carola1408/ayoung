@@ -2,7 +2,7 @@
 const mongoose = require('mongoose');
 const Schema = mongoose.Schema;
 const cartItemSchema = new Schema({
-  product_id: {
+  productId: {
     type: Schema.Types.ObjectId,
     ref: 'Product',
     required: true

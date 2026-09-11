@@ -1,0 +1,31 @@
+{
+  "results": [
+    {
+      "invoiceNumber": "DS28887229",
+      "companyName": "阿勇股份有限公司",
+      "orderId": "4",
+      "userId": "14",
+      "issueDate": "2026-08-21",
+      "randomCode": "6145",
+      "amount": 2887,
+      "status": "issued",
+      "notificationLog": [
+        {
+          "sentAt": "2026-08-21T10:30:00",
+          "channel": "email",
+          "success": true
+        },
+        {
+          "sentAt": "2026-08-21T10:31:00",
+          "channel": "sms",
+          "success": false
+        }
+      ],
+      "rawApiResponse": {
+        "apiStatus": "success",
+        "message": "Invoice issued successfully",
+        "trackingId": "INV20260821001"
+      }
+    }
+  ]
+}
