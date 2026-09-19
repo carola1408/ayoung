@@ -1,10 +1,10 @@
 {
   "results": [
     {
-      "user_id": 14,
+      "userId": 14,
       "items": [
         {
-          "product_id": "6a8fa28307b7bc3ac0e58daf",
+          "productId": "6a8fa28307b7bc3ac0e58daf",
           "name": "FA女孩個人影像門簾(圖片色)",
           "image": "https://i1.momoshop.com.tw/1752835067/goodsimg/0014/156/814/14156814_R_m.webp",
           "price": 680,
@@ -26,7 +26,7 @@
           }
         },
         {
-          "product_id": "6a8fa28307b7bc3ac0e58db0",
+          "productId": "6a8fa28307b7bc3ac0e58db0",
           "name": "2026 FA女孩應援毛巾",
           "price": 450,
           "image": "https://i2.momoshop.com.tw/1774924830/goodsimg/0015/005/130/15005130_R_m.webp",

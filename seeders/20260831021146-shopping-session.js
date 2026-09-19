@@ -1,4 +1,5 @@
 'use strict';
+const { Op } = require('sequelize');
 // 產生一個 隨機金額
 function randomTotal(min, max) {
   return Math.floor(Math.random() * (max - min + 1)) + min;

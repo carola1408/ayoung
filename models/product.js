@@ -7,7 +7,7 @@ const productSchema = new Schema({
   brand: { type: String, default: "富邦悍將" },
   price: { type: Number, required: true },
   description: { type: String, default: "" },
-  categories: [{ type: Schema.Types.ObjectId, ref: 'Category' }],
+  categories: [Number],
   discounts: [{
     type: Schema.Types.ObjectId,
     ref: 'Discount'

@@ -7,10 +7,9 @@
     "start": "node app.js",
     "dev": "nodemon app.js",
     "test": "echo \"Error: no test specified\" && exit 1",
-    "seed:products": "node mongo-seeders/productsSeeder.js",
-    "seed:categories": "node mongo-seeders/categoriesSeeder.js",
-    "seed:cart": "node mongo-seeders/cartSeeder.js",
-    "seed:discount": "node mongo-seeders/discountsSeeder.js"
+    "seed:mysql": "npx sequelize-cli db:seed:all",
+    "seed:mongodb": "node mongo-seeders/invoicesSeeder.js && node mongo-seeders/productsSeeder.js && node mongo-seeders/categoriesSeeder.js && node mongo-seeders/discountsSeeder.js && node mongo-seeders/cartSeeder.js",
+    "seed:all": "npm run seed:mysql && npm run seed:mongodb"
   },
   "keywords": [],
   "author": "",

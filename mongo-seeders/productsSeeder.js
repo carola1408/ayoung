@@ -3,7 +3,7 @@ const db = require('../config/mongoose');
 // 載入 product model
 const Product = require('../models/product');
 // 載入 products.json 這支檔案
-const productList = require('./product.json').results;
+const productList = require('./products.json').results;
 // 連線成功
 db.once('open', async () => {
   // 一次新增多筆
