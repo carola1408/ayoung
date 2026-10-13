@@ -1,13 +1,27 @@
 /* 全域選擇器設定 */
 * {
   /* 控制元素的尺寸計算方式 */
-  box-shadow: border-box;
+  box-sizing: border-box;
+  position: relative;
+}
+
+/* 字體 */
+html,
+body {
+  font-family: "微軟正黑體";
 }
 
 /* 超連結 */
 a {
   text-decoration: none;
   color: #000;
+}
+
+/* 清單 */
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
 /* 標題段落初始化「先歸零 → 再自己定義」，讓版面更一致 */

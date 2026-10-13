@@ -1,0 +1,88 @@
+{{!-- Start header --}}
+<header class="header">
+  <!-- 第一層：logo + 會員連結 + 搜尋框 -->
+  <nav class="navbar navbar-expand-lg ">
+    <div class="container">
+      <!-- 勇勇子 風格 logo -->
+      <a class="navbar-brand" href="#">
+        <img src="/images/阿勇.jpg" alt="勇勇子購物商城" loading="lazy" class="logo_desktop" role="presentation">
+        <span class="brand-text">勇勇子購物商城</span>
+      </a>
+
+      {{!-- 漢堡選單按鈕 --}}
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+        aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <!-- 右側：會員連結 + 搜尋框 -->
+      <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <div class="right-section d-flex align-items-center">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a href="#!" class="nav-link">登入/註冊</a></li>
+            <li class="nav-item"><a href="#!" class="nav-link">會員中心</a></li>
+            <li class="nav-item"><a href="#!" class="nav-link">查訂單</a></li>
+            <li class="nav-item"><a href="#!" class="nav-link">追蹤清單</a></li>
+            <li class="nav-item"><a href="#!" class="nav-link">購物車(0)</a></li>
+          </ul>
+          <!-- 第二層：商品搜尋 -->
+          <form class="d-flex" id="search-form">
+            <div class="input-group">
+              <input class="form-control me-2" type="search" placeholder="商品搜尋" aria-label="Search">
+              <button class="btn btn-outline-success" type="submit"><i
+                  class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </nav>
+  {{!--主導覽選單 --}}
+  <nav class="category-bar navbar navbar-expand-lg " role="navigation" aria-label="主選單">
+    <div class="container">
+      <div class="collapse navbar-collapse" id="mainMenu">
+        <ul class="navbar-nav category-menu justify-content-center">
+          <!-- 一般選單 -->
+          <li class="nav-item">
+            <a href="/" class="nav-link active" aria-current="page">首頁</a>
+          </li>
+          <li class="nav-item">
+            <a href="/products" class="nav-link ">全部商品</a>
+          </li>
+          <!-- 下拉選單 -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="fubonAngels" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              Fubon Angels 專區
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="fubonAngels">
+              <li><a class="dropdown-item" href="/category/10101">FA應援毛巾</a></li>
+              <li><a class="dropdown-item" href="/category/10102">FA女孩小物</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="fubonTheme" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              主題商品
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="fubonTheme">
+              <li><a class="dropdown-item" href="/category/10203">悍將十週年紀念商品</a></li>
+              <li><a class="dropdown-item" href="/category/10204">悍將英雄紀念商品</a></li>
+            </ul>
+          </li>
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" id="fubonClothes" role="button" data-bs-toggle="dropdown"
+              aria-expanded="false">
+              悍將服飾
+            </a>
+            <ul class="dropdown-menu" aria-labelledby="fubonClothes">
+              <li><a class="dropdown-item" href="/category/10306">服飾</a></li>
+              <li><a class="dropdown-item" href="/category/10305">球衣</a></li>
+            </ul>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+</header>
+
+{{!-- End header --}}

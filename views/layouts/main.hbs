@@ -11,13 +11,28 @@
   <link rel="stylesheet" href="/stylesheets/normalize.css">
   <link rel="stylesheet" href="/stylesheets/bootstrap.css">
   <link rel="stylesheet" href="/stylesheets/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
 </head>
 
 <body>
-  <!-- Start main -->
-  {{!-- 這個三花括可以抽換成其他的 HTML 內容。 --}}
-  {{{ body }}}
-  <!-- End main -->
+  <div class="wrapper">
+    {{!-- Start header --}}
+    {{>header}}
+    {{!-- End header --}}
+    <!-- 首頁主要內容：banner、商品區塊、活動區 -->
+    <!-- Start main -->
+    <section class="main">
+      {{!-- 這個三花括可以抽換成其他的 HTML 內容。 --}}
+      {{{ body }}}
+    </section>
+
+    <!-- End main -->
+    {{!-- Start footer --}}
+    <!-- 版權、聯絡資訊 -->
+    <footer class="footer"></footer>
+    {{!-- End footer --}}
+  </div>
 
   {{!-- 第三方套件 --}}
   <!-- include javascript files here -->
