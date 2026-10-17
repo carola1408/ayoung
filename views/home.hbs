@@ -38,8 +38,26 @@
 
 </section>
 <!-- Start section 2 -->
-<!-- 標題列 -->
-<!-- 人氣商品 -->
+<section class="popular-products container">
+  <!-- 標題列 -->
+  <div class="row mb-4">
+    <div class="col-12">
+      <h4 class="section-title">
+        <i class="fa-sharp fa-regular fa-face-grin"></i> 人氣商品
+      </h4>
+      </h4>
+    </div>
+  </div>
+  <!-- 人氣商品 -->
+  <div class="row">
+    {{#each popularProducts}}
+    {{> productCard this}}
+    {{/each}}
+  </div>
+</section>
+
+
+
 <!-- End section 2 -->
 <!-- Start section 3 -->
 <!-- 標題列 -->

@@ -1,4 +1,4 @@
-/* 輪播 (Carousel) Banner 區*/
+/*section 1 輪播 (Carousel) Banner 區*/
 .carousel-wrapper {
   margin-top: 50px;
 }
@@ -104,4 +104,100 @@
   /* 白色箭頭 */
   width: 24px;
   height: 24px;
+}
+
+/* section 2 商品卡 */
+.section-title {
+  /* 粉紅橫幅背景 */
+  background-color: #004b90;
+  /* 白色文字 */
+  color: #fff;
+  font-size: 24px;
+  font-weight: bold;
+  text-align: left;
+  /* 上下左右內距 */
+  padding: 0.8rem 1.2rem;
+  /* 與電視牆輪播區 */
+  margin-top: 1.5rem;
+  /* 讓橫幅寬度跟文字走 */
+  display: block;
+  width: 100%;
+  /* 為了放 icon */
+}
+
+/* 讓每個欄位都用 Flex 撐開 */
+.row>div {
+  display: flex;
+  flex-direction: column;
+  /* 確保內容垂直排列 */
+}
+
+.product-card {
+  background-color: #fff;
+  border: 1px solid #eee;
+  padding-bottom: 1rem;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  /* 讓卡片內部撐滿空間*/
+  flex-grow: 1;
+  /* 撐滿父層高度 */
+  position: relative;
+}
+
+.product-img {
+  width: 100%;
+  height: auto;
+  /* 裁切圖片但不變形 */
+  object-fit: cover;
+  /* 避免文字緊貼圖片 */
+  margin-bottom: 0.5rem;
+}
+
+.product-title {
+  font-size: 1rem;
+  font-weight: 600;
+  /* 半粗體 */
+  color: #333;
+  text-align: left;
+  line-height: 1.4;
+  /* 行距 */
+  margin-bottom: 0.5rem;
+  /* 與下方元素間距 */
+  min-height: 3rem;
+  /* 固定高度，避免卡片不齊 */
+}
+
+.product-price {
+  text-align: right;
+  font-size: 1.3rem;
+  margin-bottom: 0.5rem;
+  color: #e53935;
+  font-weight: bold;
+  padding-right: 0.5rem;
+}
+
+/* 購物車按鈕 */
+.cart-icon {
+  position: absolute;
+  /* 定位設定 */
+  top: 12rem;
+  /* 改成 bottom，固定在卡片下方 */
+  right: 1.5rem;
+  /* 距離右邊 */
+  background-color: #F17C67;
+  color: #fff;
+  padding: 5px 8px;
+  /* 上下左右調整 */
+  border-radius: 0.3rem;
+  /* 圓角設定 */
+  font-size: 1.15rem;
+  /* icon 大小 */
+  cursor: pointer;
+  /* 滑鼠移上去會變成手指，提示可點擊 */
+  z-index: 2;
+  border: none;
+  /* 移除邊框 */
 }
