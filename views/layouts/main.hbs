@@ -10,6 +10,10 @@
   {{!-- 採用normalize.css初始化 --}}
   <link rel="stylesheet" href="/stylesheets/normalize.css">
   <link rel="stylesheet" href="/stylesheets/bootstrap.css">
+  <link rel="stylesheet" href="/stylesheets/base.css">
+  <link rel="stylesheet" href="/public/stylesheets/layout/layout.css">
+  <link rel="stylesheet" href="/stylesheets/components/component-header.css">
+  <link rel="stylesheet" href="/stylesheets/pages/page-home.css">
   <link rel="stylesheet" href="/stylesheets/style.css">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 
@@ -22,10 +26,13 @@
     {{!-- End header --}}
     <!-- 首頁主要內容：banner、商品區塊、活動區 -->
     <!-- Start main -->
-    <section class="main">
-      {{!-- 這個三花括可以抽換成其他的 HTML 內容。 --}}
-      {{{ body }}}
-    </section>
+    <main role="main">
+      <div class="container">
+        {{!-- 這個三花括可以抽換成其他的 HTML 內容。 --}}
+        {{{ body }}}
+      </div>
+    </main>
+
 
     <!-- End main -->
     {{!-- Start footer --}}

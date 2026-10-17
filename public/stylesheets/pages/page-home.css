@@ -1,0 +1,107 @@
+/* 輪播 (Carousel) Banner 區*/
+.carousel-wrapper {
+  margin-top: 50px;
+}
+
+.carousel-hero {
+  position: relative;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.carousel-item img {
+  display: block;
+  width: 100%;
+  height: 400px;
+  margin: 0 auto;
+}
+
+/* 讓箭頭容器橫向排列並覆蓋整張圖片 */
+.carousel-controls {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  /* 左右分佈 */
+  transform: translateY(-50%);
+  z-index: 10;
+  pointer-events: none;
+  /* 讓點擊只作用在按鈕上 */
+}
+
+.arrow-btn {
+  background-color: #002b5c;
+  /* 深藍底色 */
+  color: #fff;
+  /* 白色箭頭 */
+  border: none;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  pointer-events: auto;
+  /* 恢復按鈕可點擊 */
+}
+
+.arrow-btn:hover {
+  background-color: #004b8d;
+  /* hover 時變亮 */
+}
+
+.arrow-btn i {
+  font-size: 24px;
+  /* 箭頭大小 */
+}
+
+.carousel-item {
+  position: relative;
+  /* 讓裡面的按鈕可以絕對定位 */
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+  position: absolute !important;
+  top: 50%;
+  /* 垂直置中 */
+  transform: translateY(-50%);
+  background-color: rgba(0, 43, 92, 0.8);
+  /* 深藍半透明背景 */
+  border: none;
+  width: 50px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10 !important;
+  /* 確保在圖片上層 */
+}
+
+.carousel-control-prev:hover,
+.carousel-control-next:hover {
+  background-color: rgba(0, 75, 141, 1);
+  /* hover 時更亮 */
+}
+
+.carousel-control-prev {
+  left: 20px;
+  /* 靠左 */
+}
+
+.carousel-control-next {
+  right: 20px;
+  /* 靠右 */
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  filter: invert(1);
+  /* 白色箭頭 */
+  width: 24px;
+  height: 24px;
+}
