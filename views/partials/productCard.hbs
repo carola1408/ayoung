@@ -1,0 +1,13 @@
+<div class="col-md-3 col-6 mb-4">
+  <!-- 商品連結區塊 -->
+  {{!-- 商品詳細頁 --}}
+  <a href="/products/{{this._id}}" class="product-card">
+    <img src="{{this. images.[0]}}" alt="{{this.name}}" class="product-img">
+    <h4 class="product-title">{{this.name}}</h4>
+    <p class="product-price">
+      <span class="price">${{this.price}}</span>
+    </p>
+  </a>
+  <!-- 購物車按鈕獨立出來 -->
+  <button class="cart-icon" aria-label="加入購物車"><i class="fa-duotone fa-solid fa-cart-shopping"></i></button>
+</div>
