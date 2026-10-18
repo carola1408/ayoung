@@ -38,7 +38,7 @@
 
 </section>
 <!-- Start section 2 -->
-<section class="popular-products container">
+<section class="popular-products container mb-5">
   <!-- 標題列 -->
   <div class="row mb-4">
     <div class="col-12">
@@ -55,12 +55,26 @@
     {{/each}}
   </div>
 </section>
-
-
-
 <!-- End section 2 -->
 <!-- Start section 3 -->
-<!-- 標題列 -->
-<!-- 精選推薦  -->
+<section class="featured-products container mb-5">
+  <!-- 標題列 -->
+  <div class="row mb-4">
+    <div class="col-12">
+      <h4 class="section-title">
+        <i class="fa-sharp fa-regular fa-face-grin"></i> 精選推薦
+      </h4>
+      </h4>
+    </div>
+  </div>
+  <!-- 精選推薦  -->
+  <div class="row">
+    {{#each featuredProducts}}
+    {{> productCard this}}
+    {{/each}}
+  </div>
+</section>
+
+
 <!-- End section 3 -->
 <!-- End main -->

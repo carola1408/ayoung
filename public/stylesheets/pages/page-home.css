@@ -125,8 +125,17 @@
   /* 為了放 icon */
 }
 
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  /* 卡片間距 */
+}
+
 /* 讓每個欄位都用 Flex 撐開 */
 .row>div {
+  flex: 1 1 calc(25% - 1rem);
+  /* 四欄等寬 */
   display: flex;
   flex-direction: column;
   /* 確保內容垂直排列 */
@@ -145,12 +154,14 @@
   flex-grow: 1;
   /* 撐滿父層高度 */
   position: relative;
+  height: 100%;
+  /* 撐滿父層高度 */
 }
 
 .product-img {
   width: 100%;
-  height: auto;
-  /* 裁切圖片但不變形 */
+  height: 220px;
+  /* 固定圖片比例 */
   object-fit: cover;
   /* 避免文字緊貼圖片 */
   margin-bottom: 0.5rem;

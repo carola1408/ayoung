@@ -7,10 +7,15 @@ const homeController = {
         .sort({ createdAt: -1 })// 最新的在前
         .limit(4)
         .lean();
+      // 查精選推薦
+      const featuredProducts = await Product.find({ isFeatured: true })
+        .limit(4)
+        .lean();
 
       // 傳到前端
       return res.render('home', {
-        popularProducts
+        popularProducts,
+        featuredProducts
       })
     } catch (err) {
       console.error(err);
