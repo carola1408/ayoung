@@ -17,6 +17,7 @@
   "type": "commonjs",
   "dependencies": {
     "bcryptjs": "^3.0.3",
+    "dayjs": "^1.11.23",
     "express": "^5.2.1",
     "express-handlebars": "^9.0.1",
     "mongoose": "^9.9.3",

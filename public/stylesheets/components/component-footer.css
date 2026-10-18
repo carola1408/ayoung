@@ -1,0 +1,19 @@
+.footer_company {
+  background-color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 0.9rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.footer p {
+  margin: 0;
+}
+
+.footer .text-muted {
+  display: block;
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: #777;
+}
