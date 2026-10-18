@@ -2,18 +2,23 @@ const Product = require('../models/product');
 const homeController = {
   getHome: async (req, res) => {
     try {
-      // 查人氣商品
-      const popularProducts = await Product.find({ isPopular: true })
+      // 新品上市
+      const newProducts = await Product.find({ isNewProduct: true })
         .sort({ createdAt: -1 })// 最新的在前
         .limit(4)
         .lean();
-      // 查精選推薦
+      // 人氣商品
+      const popularProducts = await Product.find({ isPopular: true })
+        .limit(4)
+        .lean();
+      // 精選推薦
       const featuredProducts = await Product.find({ isFeatured: true })
         .limit(4)
         .lean();
 
       // 傳到前端
       return res.render('home', {
+        newProducts,
         popularProducts,
         featuredProducts
       })

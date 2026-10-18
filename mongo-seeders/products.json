@@ -12,7 +12,7 @@
       ],
       "isPopular": true,
       "isFeatured": true,
-      "isNew": false,
+      "isNewProduct": false,
       "tags": [
         "精選推薦",
         "人氣商品"
@@ -55,7 +55,7 @@
       ],
       "isPopular": true,
       "isFeatured": false,
-      "isNew": false,
+      "isNewProduct": false,
       "tags": [
         "人氣商品"
       ],
@@ -110,7 +110,7 @@
       ],
       "isPopular": false,
       "isFeatured": true,
-      "isNew": false,
+      "isNewProduct": false,
       "tags": [
         "精選推薦"
       ],
@@ -161,7 +161,7 @@
       ],
       "isPopular": true,
       "isFeatured": false,
-      "isNew": true,
+      "isNewProduct": true,
       "tags": [
         "新品上市",
         "人氣商品"
@@ -221,7 +221,7 @@
       ],
       "isPopular": true,
       "isFeatured": false,
-      "isNew": true,
+      "isNewProduct": true,
       "tags": [
         "新品上市",
         "人氣商品"
@@ -278,7 +278,7 @@
       ],
       "isPopular": true,
       "isFeatured": false,
-      "isNew": true,
+      "isNewProduct": true,
       "tags": [
         "新品上市",
         "人氣商品"
@@ -323,7 +323,7 @@
       ],
       "isPopular": true,
       "isFeatured": false,
-      "isNew": true,
+      "isNewProduct": true,
       "tags": [
         "新品上市",
         "人氣商品"
@@ -367,7 +367,7 @@
       ],
       "isPopular": false,
       "isFeatured": false,
-      "isNew": true,
+      "isNewProduct": true,
       "tags": [
         "新品上市"
       ],
@@ -410,7 +410,7 @@
       ],
       "isPopular": false,
       "isFeatured": true,
-      "isNew": true,
+      "isNewProduct": true,
       "tags": [
         "新品上市",
         "精選推薦"
@@ -454,7 +454,7 @@
       ],
       "isPopular": false,
       "isFeatured": true,
-      "isNew": true,
+      "isNewProduct": true,
       "tags": [
         "新品上市",
         "精選推薦"
@@ -498,7 +498,7 @@
       ],
       "isPopular": false,
       "isFeatured": true,
-      "isNew": true,
+      "isNewProduct": true,
       "tags": [
         "新品上市",
         "精選推薦"
@@ -542,7 +542,7 @@
       ],
       "isPopular": false,
       "isFeatured": true,
-      "isNew": true,
+      "isNewProduct": true,
       "tags": [
         "新品上市",
         "精選推薦"
@@ -589,7 +589,7 @@
       ],
       "isPopular": false,
       "isFeatured": true,
-      "isNew": true,
+      "isNewProduct": true,
       "tags": [
         "新品上市",
         "精選推薦"
@@ -637,7 +637,7 @@
       ],
       "isPopular": false,
       "isFeatured": true,
-      "isNew": true,
+      "isNewProduct": true,
       "tags": [
         "新品上市",
         "精選推薦"
@@ -684,7 +684,7 @@
       ],
       "isPopular": false,
       "isFeatured": true,
-      "isNew": true,
+      "isNewProduct": true,
       "tags": [
         "新品上市",
         "精選推薦"
@@ -732,7 +732,7 @@
       ],
       "isPopular": false,
       "isFeatured": true,
-      "isNew": true,
+      "isNewProduct": true,
       "tags": [
         "新品上市",
         "精選推薦"
@@ -779,7 +779,7 @@
       ],
       "isPopular": false,
       "isFeatured": true,
-      "isNew": true,
+      "isNewProduct": true,
       "tags": [
         "新品上市",
         "精選推薦"
@@ -828,7 +828,7 @@
       ],
       "isPopular": false,
       "isFeatured": false,
-      "isNew": false,
+      "isNewProduct": false,
       "tags": [],
       "inStock": true,
       "stock": 1000,
@@ -875,7 +875,7 @@
       ],
       "isPopular": false,
       "isFeatured": false,
-      "isNew": false,
+      "isNewProduct": false,
       "tags": [],
       "inStock": true,
       "stock": 1000,
@@ -922,7 +922,7 @@
       ],
       "isPopular": false,
       "isFeatured": true,
-      "isNew": true,
+      "isNewProduct": true,
       "tags": [
         "新品上市"
       ],
@@ -970,7 +970,7 @@
       ],
       "isPopular": false,
       "isFeatured": true,
-      "isNew": true,
+      "isNewProduct": true,
       "tags": [
         "新品上市"
       ],
@@ -1020,7 +1020,7 @@
       ],
       "isPopular": false,
       "isFeatured": true,
-      "isNew": true,
+      "isNewProduct": true,
       "tags": [
         "新品上市"
       ],
@@ -1070,7 +1070,7 @@
       ],
       "isPopular": false,
       "isFeatured": true,
-      "isNew": true,
+      "isNewProduct": true,
       "tags": [
         "新品上市"
       ],
@@ -1120,7 +1120,7 @@
       ],
       "isPopular": false,
       "isFeatured": true,
-      "isNew": true,
+      "isNewProduct": true,
       "tags": [
         "新品上市"
       ],
