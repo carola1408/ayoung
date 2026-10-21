@@ -3,10 +3,12 @@ const express = require('express');
 const router = express.Router();
 //新增，載入 controller
 const homeController = require('../controllers/home-controller');
+const productController = require('../controllers/products-controller')
 //新增這行，載入 admin.js
 const admin = require('./modules/admin')
 
-
+// 商品列表頁
+router.get('/products', productController.getProducts)
 router.use('/admin', admin);
 //前台首頁
 router.get('/', homeController.getHome);
