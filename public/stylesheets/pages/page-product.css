@@ -1,0 +1,332 @@
+/* 商品圖片 */
+/* 大圖 */
+.product-info__image-main img {
+  width: 100%;
+  display: block;
+}
+
+/* 縮圖 */
+.product-info__image-gallery {
+  display: flex;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+/* 縮圖按鈕 */
+.product-info__thumb {
+  border: 1px solid #ddd;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+/* 縮圖大小 */
+.product-info__thumb img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  display: block;
+}
+
+/*  商品資訊 */
+.product-info,
+.addon-section,
+.product-details {
+  border: 1px solid #aaa;
+  padding: 2rem;
+  margin-top: 2rem;
+}
+
+.product-sku {
+  font-size: 14px;
+  color: #999;
+  margin-bottom: 8px;
+}
+
+.product-name {
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin-bottom: 16px;
+}
+
+.product-brand {
+  color: #1683e9;
+  font-weight: 700;
+}
+
+/*商品金額  */
+.price-block {
+  margin: 24px 0;
+  padding: 20px 0;
+  border-top: 1px solid #e5e5e5;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.product-price {
+  font-size: 2rem;
+  color: #d00;
+  font-weight: 900;
+}
+
+/* 商品折扣 */
+.product-discounts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 16px 0 24px;
+}
+
+.discount-title {
+  width: 100%;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 6px;
+}
+
+.discount-tag {
+  display: inline-flex;
+  align-items: center;
+
+  padding: 4px 10px;
+
+  color: #d93025;
+
+  border: 1px solid #d93025;
+  border-radius: 4px;
+
+  background: #fff5f5;
+
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* 商品描述 */
+.product-description {
+  list-style: disc;
+  color: #404040;
+  font-size: 13px;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+/* 商品種類 */
+.product-info__option {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.product-info__label {
+  width: 80px;
+  flex-shrink: 0;
+  color: #444;
+  font-weight: 600;
+}
+
+.product-info__values {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.option-btn {
+  min-width: 70px;
+  padding: 8px 12px;
+
+  border: 1px solid #ddd;
+  background: #fff;
+
+  transition: .3s;
+}
+
+.option-btn:hover {
+  border-color: #005bac;
+}
+
+/* 數量選擇器 */
+/* 數量區塊：垂直排列 */
+.quantity-block {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+/* 標籤文字 */
+.quantity-label {
+  font-weight: bold;
+  color: #333;
+  font-size: 14px;
+}
+
+/* 數量選擇器：橘框、橫向排列 */
+.quantity-selector {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  /* 元素之間不要留空 */
+  padding: 0;
+  /* 避免內部空隙 */
+  width: fit-content;
+  /* 讓寬度剛好包住內容 */
+  overflow: hidden;
+  width: fit-content;
+  /* 讓寬度自動依內容大小 */
+  margin-left: auto;
+  /* 把整個區塊推到右邊 */
+  font-size: 20px;
+  /* 整體字體放大 */
+  height: 48px;
+  /* 高度加大 */
+  border: 1px solid #ccc;
+}
+
+/* 加減按鈕 */
+.qty-btn {
+  background-color: #fff;
+  color: #F17C67;
+  border: none;
+  padding: 12px 16px;
+  cursor: pointer;
+}
+
+/* 數字輸入框 */
+.qty-input {
+  width: 60px;
+  text-align: center;
+  border: none;
+  font-size: 20px;
+  padding: 0;
+}
+
+.qty-btn,
+.qty-input {
+  height: 48px;
+  box-sizing: border-box;
+}
+
+/* 隱藏上下箭頭：Chrome / Safari */
+.qty-input::-webkit-outer-spin-button,
+.qty-input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* 隱藏上下箭頭：Firefox */
+.qty-input {
+  -moz-appearance: textfield;
+}
+
+/* 購物車按鈕 */
+.action-buttons {
+  display: flex;
+  /* 按鈕之間的間距 */
+  gap: 12px;
+  margin-top: 16px;
+  /* 水平置中 */
+  justify-content: center;
+}
+
+.btn-cart {
+  background-color: #6E7C7C;
+  color: #ffffff;
+  border: none;
+  padding: 12px 24px;
+  font-size: 16px;
+  /* 四個圓滑角*/
+  border-radius: 5px;
+  border-color: #6E7C7C;
+  cursor: pointer;
+}
+
+.btn-buy {
+  background-color: #F17C67;
+  color: #ffffff;
+  border: none;
+  padding: 15px 30px;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  /* 滑鼠移上去會變成手形 */
+}
+
+.btn-cart,
+.btn-buy {
+  width: 250px;
+  height: 56px;
+
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* 防止文字長短影響寬度 */
+.action-buttons button {
+  min-width: 160px;
+  text-align: center;
+}
+
+/* 運送付款 */
+.shipping-payment-block {
+  margin-top: 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-left: 12px;
+  /* 整個區塊統一左邊距 */
+}
+
+.shipping-payment-title {
+  border-left: 2px solid #6E7C7C;
+  padding-left: 10px;
+  font-size: 16px;
+  color: #333;
+  margin: 20px 0 10px;
+}
+
+.shipping-card,
+.payment-card {
+  font-size: 14px;
+  line-height: 1.4;
+  margin-bottom: 12px;
+  background-color: #f9f9f9;
+  padding-left: 12px;
+  /* ✅ 跟標題對齊 */
+}
+
+.shippingOptions,
+.paymentOptions {
+  display: flex;
+  font-size: 14px;
+  flex-wrap: wrap;
+  padding-left: 0;
+  margin-left: 0;
+}
+
+shipping-card h6,
+.payment-card h6 {
+  font-weight: bolder;
+}
+
+
+.shipping-card h6,
+.payment-card h6,
+.shipping-card li,
+.payment-card li {
+  margin-bottom: 8px;
+  /* ✅ 標題與列表之間的間隔 */
+}
+
+/* 用 CSS 加頓號 */
+.shippingOptions li::after,
+.paymentOptions li::after {
+  content: "、";
+  /* 每個 li 後面加頓號 */
+}
+
+.shippingOptions li:last-child::after,
+.paymentOptions li:last-child::after {
+  content: "";
+  /* 最後一個不加頓號 */
+}

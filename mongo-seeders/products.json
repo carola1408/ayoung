@@ -5,7 +5,10 @@
       "name": "2025 FA旋轉壓克力插牌(圖片色)",
       "brand": "富邦悍將",
       "price": 480,
-      "description": "FA女孩旋轉壓克力插牌，小巧精緻奢華，療癒小物值得收藏。採用高透明度壓克力材質，設計獨特，適合擺放於桌面或展示櫃，為生活增添亮點。",
+      "description": [
+        "FA女孩旋轉壓克力插牌，小巧精緻奢華，療癒小物值得收藏。",
+        "採用高透明度壓克力材質，設計獨特，適合擺放於桌面或展示櫃，為生活增添亮點。"
+      ],
       "categories": [
         101,
         10102
@@ -20,18 +23,28 @@
       "inStock": true,
       "stock": 3000,
       "images": [
-        "https://i2.momoshop.com.tw/1746075687/goodsimg/0013/919/522/13919522_R_m.webp"
+        "https://i2.momoshop.com.tw/1746075687/goodsimg/0013/919/522/13919522_R_m.webp",
+        "https://i4.momoshop.com.tw/1746075687/goodsimg/0013/919/522/13919522_R1_m.webp"
       ],
-      "options": {
-        "color": [
-          "圖片色"
-        ],
-        "style": [
-          "李珠珢",
-          "檸檬"
-        ],
-        "size": []
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "圖片色"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": [
+            "李珠珢",
+            "檸檬"
+          ]
+        },
+        {
+          "type": "尺寸",
+          "values": []
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -48,7 +61,10 @@
       "name": "2025 FA女孩影像應援扇(圖片色)",
       "brand": "富邦悍將",
       "price": 150,
-      "description": "2025 FA女孩影像應援扇，夏日看球必備!!年度小物 我要全部!!",
+      "description": [
+        "2025 FA女孩影像應援扇，夏日看球必備!!",
+        "年度小物 我要全部!!"
+      ],
       "categories": [
         101,
         10102
@@ -62,31 +78,42 @@
       "inStock": true,
       "stock": 1000,
       "images": [
-        "https://i1.momoshop.com.tw/1751953756/goodsimg/0014/156/472/14156472_R_m.webp"
+        "https://i1.momoshop.com.tw/1751953756/goodsimg/0014/156/472/14156472_R_m.webp",
+        "https://i3.momoshop.com.tw/1751953756/goodsimg/0014/156/472/14156472_R1_m.webp",
+        "https://i2.momoshop.com.tw/1751953756/goodsimg/0014/156/472/14156472_R2_m.webp"
       ],
-      "options": {
-        "color": [
-          "圖片色"
-        ],
-        "style": [
-          "李珠珢",
-          "檸檬",
-          "禾羽",
-          "奶昔",
-          "丹丹",
-          "潔米",
-          "秀秀子",
-          "安娜",
-          "卡洛琳",
-          "李雅英",
-          "慈妹",
-          "雅惟",
-          "栗子",
-          "沁沁",
-          "Jessy"
-        ],
-        "size": []
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "圖片色"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": [
+            "李珠珢",
+            "檸檬",
+            "禾羽",
+            "奶昔",
+            "丹丹",
+            "潔米",
+            "秀秀子",
+            "安娜",
+            "卡洛琳",
+            "李雅英",
+            "慈妹",
+            "雅惟",
+            "栗子",
+            "沁沁",
+            "Jessy"
+          ]
+        },
+        {
+          "type": "尺寸",
+          "values": []
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -103,7 +130,10 @@
       "name": "FA女孩個人影像門簾(圖片色)",
       "brand": "富邦悍將",
       "price": 680,
-      "description": "2025 FA女孩個人影像門簾，Angels迎接你回家!!療癒商品值得收藏。",
+      "description": [
+        "2025 FA女孩個人影像門簾，Angels迎接你回家!!",
+        "療癒商品值得收藏。"
+      ],
       "categories": [
         101,
         10102
@@ -123,21 +153,30 @@
         "https://i1.momoshop.com.tw/1752835067/goodsimg/0014/156/814/14156814_R3_m.webp",
         "https://i3.momoshop.com.tw/1752835067/goodsimg/0014/156/814/14156814_R4_m.webp"
       ],
-      "options": {
-        "color": [
-          "圖片色"
-        ],
-        "style": [
-          "李珠珢",
-          "禾羽",
-          "奶昔",
-          "潔米",
-          "秀秀子",
-          "李雅英",
-          "南珉貞"
-        ],
-        "size": []
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "圖片色"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": [
+            "李珠珢",
+            "禾羽",
+            "奶昔",
+            "潔米",
+            "秀秀子",
+            "李雅英",
+            "南珉貞"
+          ]
+        },
+        {
+          "type": "尺寸",
+          "values": []
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -154,7 +193,7 @@
       "name": "2026 FA女孩應援毛巾",
       "brand": "富邦悍將",
       "price": 450,
-      "description": "",
+      "description": [],
       "categories": [
         101,
         10102
@@ -174,30 +213,39 @@
         "https://i2.momoshop.com.tw/1774924830/goodsimg/0015/005/130/15005130_R2_m.webp",
         "https://i1.momoshop.com.tw/1774924830/goodsimg/0015/005/130/15005130_R3_m.webp"
       ],
-      "options": {
-        "color": [
-          "圖片色"
-        ],
-        "style": [
-          "李珠珢",
-          "禾羽",
-          "奶昔",
-          "潔米",
-          "秀秀子",
-          "李雅英",
-          "南珉貞",
-          "潔潔",
-          "陳愉",
-          "呱呱",
-          "丹丹",
-          "鄔語葶",
-          "安娜",
-          "卡洛琳",
-          "慈妹",
-          "李晧禎"
-        ],
-        "size": []
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "圖片色"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": [
+            "李珠珢",
+            "禾羽",
+            "奶昔",
+            "潔米",
+            "秀秀子",
+            "李雅英",
+            "南珉貞",
+            "潔潔",
+            "陳愉",
+            "呱呱",
+            "丹丹",
+            "鄔語葶",
+            "安娜",
+            "卡洛琳",
+            "慈妹",
+            "李晧禎"
+          ]
+        },
+        {
+          "type": "尺寸",
+          "values": []
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -214,7 +262,7 @@
       "name": "悍將十週年背號TEE",
       "brand": "富邦悍將",
       "price": 1050,
-      "description": "",
+      "description": [],
       "categories": [
         102,
         10201
@@ -233,28 +281,37 @@
         "https://i4.momoshop.com.tw/1781029590/goodsimg/0015/342/877/15342877_R1_m.webp",
         "https://i4.momoshop.com.tw/1781029590/goodsimg/0015/342/877/15342877_R2_m.webp"
       ],
-      "options": {
-        "color": [
-          "圖片色"
-        ],
-        "style": [
-          "張奕",
-          "王念好",
-          "范國宸",
-          "曾峻岳",
-          "戴培峰",
-          "張育成"
-        ],
-        "size": [
-          "XS",
-          "S",
-          "M",
-          "L",
-          "XL",
-          "2XL",
-          "3XL"
-        ]
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "圖片色"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": [
+            "張奕",
+            "王念好",
+            "范國宸",
+            "曾峻岳",
+            "戴培峰",
+            "張育成"
+          ]
+        },
+        {
+          "type": "尺寸",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "XL",
+            "2XL",
+            "3XL"
+          ]
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -291,15 +348,24 @@
         "https://i4.momoshop.com.tw/1777268850/goodsimg/0015/182/176/15182176_R2_m.webp",
         "https://i3.momoshop.com.tw/1777268850/goodsimg/0015/182/176/15182176_R3_m.webp"
       ],
-      "options": {
-        "color": [
-          "圖片色"
-        ],
-        "style": [],
-        "size": [
-          "One Size"
-        ]
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "圖片色"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": []
+        },
+        {
+          "type": "尺寸",
+          "values": [
+            "One Size"
+          ]
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -316,7 +382,7 @@
       "name": "悍將十週年球衣造型抱枕(球員款)",
       "brand": "富邦悍將",
       "price": 850,
-      "description": "",
+      "description": [],
       "categories": [
         102,
         10201
@@ -337,13 +403,22 @@
         "https://i2.momoshop.com.tw/1780638891/goodsimg/0015/342/887/15342887_R3_m.webp",
         "https://i2.momoshop.com.tw/1780638891/goodsimg/0015/342/887/15342887_R4_m.webp"
       ],
-      "options": {
-        "color": [
-          "圖片色"
-        ],
-        "style": [],
-        "size": []
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "圖片色"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": []
+        },
+        {
+          "type": "尺寸",
+          "values": []
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -360,7 +435,7 @@
       "name": "草寫隊名網眼購物提袋(寶藍)",
       "brand": "富邦悍將",
       "price": 400,
-      "description": "",
+      "description": [],
       "categories": [
         102,
         10201
@@ -378,15 +453,24 @@
         "https://i1.momoshop.com.tw/1774929445/goodsimg/0015/055/485/15055485_R1_m.webp",
         "https://i4.momoshop.com.tw/1774929445/goodsimg/0015/055/485/15055485_R2_m.webp"
       ],
-      "options": {
-        "color": [
-          "寶藍"
-        ],
-        "style": [],
-        "size": [
-          "One Size"
-        ]
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "寶藍"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": []
+        },
+        {
+          "type": "尺寸",
+          "values": [
+            "One Size"
+          ]
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -403,7 +487,7 @@
       "name": "2026悍將戰神紀念毛巾(張育成)",
       "brand": "富邦悍將",
       "price": 480,
-      "description": "",
+      "description": [],
       "categories": [
         102,
         10202
@@ -420,17 +504,26 @@
       "images": [
         "https://i1.momoshop.com.tw/1773712054/goodsimg/0015/028/111/15028111_R_m.webp"
       ],
-      "options": {
-        "color": [
-          "圖片色"
-        ],
-        "style": [
-          "張育成"
-        ],
-        "size": [
-          "One Size"
-        ]
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "圖片色"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": [
+            "張育成"
+          ]
+        },
+        {
+          "type": "尺寸",
+          "values": [
+            "One Size"
+          ]
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -447,7 +540,7 @@
       "name": "2026勝投怪盜紀念毛巾(張奕)",
       "brand": "富邦悍將",
       "price": 480,
-      "description": "",
+      "description": [],
       "categories": [
         102,
         10202
@@ -464,17 +557,26 @@
       "images": [
         "https://i2.momoshop.com.tw/1773712048/goodsimg/0015/028/109/15028109_R_m.webp"
       ],
-      "options": {
-        "color": [
-          "圖片色"
-        ],
-        "style": [
-          "張奕"
-        ],
-        "size": [
-          "One Size"
-        ]
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "圖片色"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": [
+            "張奕"
+          ]
+        },
+        {
+          "type": "尺寸",
+          "values": [
+            "One Size"
+          ]
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -491,7 +593,7 @@
       "name": "2026護國神山紀念毛巾(曾峻岳)",
       "brand": "富邦悍將",
       "price": 480,
-      "description": "",
+      "description": [],
       "categories": [
         102,
         10202
@@ -508,17 +610,26 @@
       "images": [
         "https://i3.momoshop.com.tw/1773712050/goodsimg/0015/028/110/15028110_R_m.webp"
       ],
-      "options": {
-        "color": [
-          "圖片色"
-        ],
-        "style": [
-          "曾峻岳"
-        ],
-        "size": [
-          "One Size"
-        ]
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "圖片色"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": [
+            "曾峻岳"
+          ]
+        },
+        {
+          "type": "尺寸",
+          "values": [
+            "One Size"
+          ]
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -535,7 +646,7 @@
       "name": "2026悍將戰神影像紀念球(張育成)",
       "brand": "富邦悍將",
       "price": 380,
-      "description": "",
+      "description": [],
       "categories": [
         102,
         10202
@@ -555,17 +666,26 @@
         "https://i2.momoshop.com.tw/1773712067/goodsimg/0015/028/114/15028114_R1_m.webp",
         "https://i4.momoshop.com.tw/1773712067/goodsimg/0015/028/114/15028114_R3_m.webp"
       ],
-      "options": {
-        "color": [
-          "圖片色"
-        ],
-        "style": [
-          "張育成"
-        ],
-        "size": [
-          "One Size"
-        ]
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "圖片色"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": [
+            "張育成"
+          ]
+        },
+        {
+          "type": "尺寸",
+          "values": [
+            "One Size"
+          ]
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -582,7 +702,7 @@
       "name": "2026張育成悍將戰神紀念TEE(黑_S-3XL)",
       "brand": "富邦悍將",
       "price": 1280,
-      "description": "",
+      "description": [],
       "categories": [
         102,
         10202
@@ -602,18 +722,29 @@
         "https://i2.momoshop.com.tw/1773712043/goodsimg/0015/028/107/15028107_R2_m.webp",
         "https://i3.momoshop.com.tw/1773712043/goodsimg/0015/028/107/15028107_R3_m.webp"
       ],
-      "options": {
-        "color": [
-          "黑"
-        ],
-        "style": [],
-        "size": [
-          "S",
-          "L",
-          "XL",
-          "2XL"
-        ]
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "黑"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": [
+            "張育成"
+          ]
+        },
+        {
+          "type": "尺寸",
+          "values": [
+            "S",
+            "L",
+            "XL",
+            "2XL"
+          ]
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -630,7 +761,7 @@
       "name": "2026勝投怪盜影像紀念球(張奕)",
       "brand": "富邦悍將",
       "price": 380,
-      "description": "",
+      "description": [],
       "categories": [
         102,
         10202
@@ -650,17 +781,26 @@
         "https://i2.momoshop.com.tw/1773712060/goodsimg/0015/028/112/15028112_R2_m.webp",
         "https://i2.momoshop.com.tw/1773712060/goodsimg/0015/028/112/15028112_R3_m.webp"
       ],
-      "options": {
-        "color": [
-          "圖片色"
-        ],
-        "style": [
-          "張奕"
-        ],
-        "size": [
-          "One Size"
-        ]
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "圖片色"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": [
+            "張奕"
+          ]
+        },
+        {
+          "type": "尺寸",
+          "values": [
+            "One Size"
+          ]
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -677,7 +817,7 @@
       "name": "2026張奕勝投怪盜紀念TEE(黑_S-3XL)",
       "brand": "富邦悍將",
       "price": 1280,
-      "description": "",
+      "description": [],
       "categories": [
         102,
         10202
@@ -697,18 +837,29 @@
         "https://i1.momoshop.com.tw/1773712035/goodsimg/0015/028/101/15028101_R2_m.webp",
         "https://i3.momoshop.com.tw/1773712035/goodsimg/0015/028/101/15028101_R3_m.webp"
       ],
-      "options": {
-        "color": [
-          "黑"
-        ],
-        "style": [],
-        "size": [
-          "S",
-          "M",
-          "L",
-          "XL"
-        ]
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "黑"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": [
+            "張奕"
+          ]
+        },
+        {
+          "type": "尺寸",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "XL"
+          ]
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -725,7 +876,7 @@
       "name": "2026護國神山影像紀念球(曾峻岳)",
       "brand": "富邦悍將",
       "price": 380,
-      "description": "",
+      "description": [],
       "categories": [
         102,
         10202
@@ -745,17 +896,26 @@
         "https://i3.momoshop.com.tw/1773712063/goodsimg/0015/028/113/15028113_R2_m.webp",
         "https://i1.momoshop.com.tw/1773712063/goodsimg/0015/028/113/15028113_R3_m.webp"
       ],
-      "options": {
-        "color": [
-          "圖片色"
-        ],
-        "style": [
-          "曾峻岳"
-        ],
-        "size": [
-          "One Size"
-        ]
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "圖片色"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": [
+            "曾峻岳"
+          ]
+        },
+        {
+          "type": "尺寸",
+          "values": [
+            "One Size"
+          ]
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -772,7 +932,7 @@
       "name": "2026曾峻岳護國神山紀念TEE(黑_S-3XL)",
       "brand": "富邦悍將",
       "price": 1280,
-      "description": "",
+      "description": [],
       "categories": [
         102,
         10202
@@ -792,19 +952,28 @@
         "https://i1.momoshop.com.tw/1773712040/goodsimg/0015/028/104/15028104_R2_m.webp",
         "https://i3.momoshop.com.tw/1773712035/goodsimg/0015/028/101/15028101_R3_m.webp"
       ],
-      "options": {
-        "color": [
-          "黑"
-        ],
-        "style": [],
-        "size": [
-          "S",
-          "M",
-          "L",
-          "2XL",
-          "3XL"
-        ]
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "黑"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": []
+        },
+        {
+          "type": "尺寸",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "2XL",
+            "3XL"
+          ]
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -821,7 +990,7 @@
       "name": "GUARDIANS經典款棒球夾克(深寶藍_XS-3XL)",
       "brand": "富邦悍將",
       "price": 2550,
-      "description": "",
+      "description": [],
       "categories": [
         103,
         10305
@@ -839,19 +1008,28 @@
         "https://i2.momoshop.com.tw/1772645012/goodsimg/0011/119/052/11119052_R3_m.webp",
         "https://i4.momoshop.com.tw/1772645012/goodsimg/0011/119/052/11119052_R4_m.webp"
       ],
-      "options": {
-        "color": [
-          "深寶藍"
-        ],
-        "style": [],
-        "size": [
-          "S",
-          "M",
-          "L",
-          "2XL",
-          "3XL"
-        ]
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "深寶藍"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": []
+        },
+        {
+          "type": "尺寸",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "2XL",
+            "3XL"
+          ]
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -868,7 +1046,7 @@
       "name": "悍將飛行夾克(鐵灰_S-3XL)",
       "brand": "富邦悍將",
       "price": 2850,
-      "description": "",
+      "description": [],
       "categories": [
         103,
         10305
@@ -886,19 +1064,28 @@
         "https://i4.momoshop.com.tw/1771843602/goodsimg/0014/982/003/14982003_R3_m.webp",
         "https://i2.momoshop.com.tw/1771843602/goodsimg/0014/982/003/14982003_R4_m.webp"
       ],
-      "options": {
-        "color": [
-          "鐵灰"
-        ],
-        "style": [],
-        "size": [
-          "S",
-          "M",
-          "L",
-          "2XL",
-          "3XL"
-        ]
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "鐵灰"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": []
+        },
+        {
+          "type": "尺寸",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "2XL",
+            "3XL"
+          ]
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -915,7 +1102,7 @@
       "name": "NEW無背號排汗TEE(深寶藍_XS-3XL)",
       "brand": "富邦悍將",
       "price": 880,
-      "description": "",
+      "description": [],
       "categories": [
         103,
         10305
@@ -934,19 +1121,28 @@
         "https://i2.momoshop.com.tw/1692208159/goodsimg/0010/142/627/10142627_R3_m.webp",
         "https://i4.momoshop.com.tw/1692208159/goodsimg/0010/142/627/10142627_R4_m.webp"
       ],
-      "options": {
-        "color": [
-          "深寶藍"
-        ],
-        "style": [],
-        "size": [
-          "S",
-          "M",
-          "L",
-          "2XL",
-          "3XL"
-        ]
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "深寶藍"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": []
+        },
+        {
+          "type": "尺寸",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "2XL",
+            "3XL"
+          ]
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -963,7 +1159,11 @@
       "name": "2026球迷版球衣(主場白_XXS-4XL)",
       "brand": "富邦悍將",
       "price": 1950,
-      "description": "2026悍將主場球衣。日曜藍色系簡約點綴清新感UP。主場應援必備熱門款式。",
+      "description": [
+        "2026悍將主場球衣。",
+        "日曜藍色系簡約點綴清新感UP。",
+        "主場應援必備熱門款式。"
+      ],
       "categories": [
         103,
         10306
@@ -983,20 +1183,29 @@
         "https://i3.momoshop.com.tw/1769786964/goodsimg/0011/113/954/11113954_R3_m.webp",
         "https://i2.momoshop.com.tw/1769786964/goodsimg/0011/113/954/11113954_R4_m.webp"
       ],
-      "options": {
-        "color": [
-          "白"
-        ],
-        "style": [],
-        "size": [
-          "S",
-          "M",
-          "L",
-          "2XL",
-          "3XL",
-          "4XL"
-        ]
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "白"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": []
+        },
+        {
+          "type": "尺寸",
+          "values": [
+            "S",
+            "M",
+            "L",
+            "2XL",
+            "3XL",
+            "4XL"
+          ]
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -1013,7 +1222,11 @@
       "name": "2026球迷版球衣(假日款_XXS-4XL)",
       "brand": "富邦悍將",
       "price": 1950,
-      "description": "2026悍將假日球衣。日曜藍漸層設計增添層次感。假日應援必備熱門款式。",
+      "description": [
+        "2026悍將假日球衣。",
+        "日曜藍漸層設計增添層次感。",
+        "假日應援必備熱門款式。"
+      ],
       "categories": [
         103,
         10306
@@ -1033,20 +1246,29 @@
         "https://i4.momoshop.com.tw/1769786966/goodsimg/0012/631/206/12631206_R3_m.webp",
         "https://i2.momoshop.com.tw/1769786966/goodsimg/0012/631/206/12631206_R4_m.webp"
       ],
-      "options": {
-        "color": [
-          "日曜藍"
-        ],
-        "style": [],
-        "size": [
-          "XS",
-          "S",
-          "M",
-          "L",
-          "2XL",
-          "3XL"
-        ]
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "日曜藍"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": []
+        },
+        {
+          "type": "尺寸",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "2XL",
+            "3XL"
+          ]
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -1063,7 +1285,11 @@
       "name": "愛戀邱比特主題球衣(粉白_XXS-4XL)",
       "brand": "富邦悍將",
       "price": 2250,
-      "description": "2026愛戀邱比特主題球衣。浪漫氛圍配色 x 戀愛元素設計。不只球場能穿 日常也好搭配。",
+      "description": [
+        "2026愛戀邱比特主題球衣。",
+        "浪漫氛圍配色 x 戀愛元素設計。",
+        "不只球場能穿 日常也好搭配。"
+      ],
       "categories": [
         103,
         10306
@@ -1083,20 +1309,29 @@
         "https://i3.momoshop.com.tw/1778061450/goodsimg/0015/206/397/15206397_R3_m.webp",
         "https://i1.momoshop.com.tw/1778061450/goodsimg/0015/206/397/15206397_R4_m.webp"
       ],
-      "options": {
-        "color": [
-          "粉白"
-        ],
-        "style": [],
-        "size": [
-          "XS",
-          "S",
-          "M",
-          "L",
-          "2XL",
-          "3XL"
-        ]
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "粉白"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": []
+        },
+        {
+          "type": "尺寸",
+          "values": [
+            "XS",
+            "S",
+            "M",
+            "L",
+            "2XL",
+            "3XL"
+          ]
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",
@@ -1113,7 +1348,11 @@
       "name": "2026球迷版球衣(客場藍_XXS-4XL)",
       "brand": "富邦悍將",
       "price": 1950,
-      "description": "2026悍將客場球衣。復古條紋設計俐落有型。客場湛藍出擊應援必備熱門款式。",
+      "description": [
+        "2026悍將客場球衣。",
+        "復古條紋設計俐落有型。",
+        "客場湛藍出擊應援必備熱門款式。"
+      ],
       "categories": [
         103,
         10306
@@ -1133,15 +1372,24 @@
         "https://i1.momoshop.com.tw/1769786966/goodsimg/0011/113/955/11113955_R3_m.webp",
         "https://i4.momoshop.com.tw/1769786966/goodsimg/0011/113/955/11113955_R4_m.webp"
       ],
-      "options": {
-        "color": [
-          "寶藍"
-        ],
-        "style": [],
-        "size": [
-          "XS"
-        ]
-      },
+      "options": [
+        {
+          "type": "顏色",
+          "values": [
+            "寶藍"
+          ]
+        },
+        {
+          "type": "款式",
+          "values": []
+        },
+        {
+          "type": "尺寸",
+          "values": [
+            "XS"
+          ]
+        }
+      ],
       "shippingOptions": [
         "7-11取貨",
         "全家取貨",

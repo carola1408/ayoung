@@ -1,7 +1,15 @@
+/* 第三方 */
 @import url('normalize.css');
 @import url('bootstrap.css');
+/* 基礎 */
 @import url('base.css');
+/* 版型 */
 @import url('layout/layout.css');
+/* components元件 */
 @import url('components/component-header.css');
 @import url('components/component-category.css');
 @import url('components/component-footer.css');
+
+/* pages */
+@import url('pages/page-home.css');
+@import url('pages/page-product.css');
