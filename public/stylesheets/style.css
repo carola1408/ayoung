@@ -9,6 +9,7 @@
 @import url('components/component-header.css');
 @import url('components/component-category.css');
 @import url('components/component-footer.css');
+@import url('components/component-breadcrumb.css');
 
 /* pages */
 @import url('pages/page-home.css');

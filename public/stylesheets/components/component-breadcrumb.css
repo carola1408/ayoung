@@ -1,0 +1,59 @@
+/* 麵包屑 */
+.breadcrumb-area {
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+/*麵包屑導覽列的外框設定 */
+.breadcrumb-wrapper {
+  /* 啟用 Flexbox，讓子元素並排 */
+  display: flex;
+  /* 垂直置中對齊子元素 */
+  align-items: center;
+  /* 靠右對齊 */
+  justify-content: flex-end;
+  /* 子元素之間的間距 */
+  gap: 0.5rem;
+  /* 與下方內容保持間距 */
+  margin-bottom: 20px;
+  font-size: 14px;
+  /* 設定字體粗細 */
+  font-weight: 400;
+  /* 關鍵：讓容器撐滿整行 */
+  width: 100%;
+}
+
+/* 把 Bootstrap 預設的 breadcrumb 樣式清掉 */
+.breadcrumb {
+  display: flex;
+  margin-bottom: 0;
+  padding: 0;
+  background: none;
+  font-size: 14px;
+  font-weight: 400;
+}
+
+/* 首頁 icon樣式設定 */
+.breadcrumb-wrapper .fa-store {
+  font-size: 1rem;
+  color: #6E7C7C;
+
+}
+
+
+/*目前所在頁面樣式設定。 */
+.breadcrumb-item.active {
+  color: #6E7C7C;
+  display: flex;
+  align-items: center;
+  gap: 0.1rem;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+/* 改成箭頭分隔符號 */
+.breadcrumb-item+.breadcrumb-item::before {
+  content: ">";
+  color: #6E7C7C;
+  padding: 0 0.5rem;
+}

@@ -10,9 +10,17 @@ const productController = {
         ...product,
         id: product._id.toString()
       }))
-
+      // 麵包屑
+      const breadcrumbs = [
+        { icon: 'fa-solid fa-store', url: '/' }, // 商店 → 首頁
+        {
+          label: '全部商品',
+          active: true
+        }
+      ]
       res.render('products', {
-        products: productWithId
+        products: productWithId,
+        breadcrumbs
       })
 
     } catch (err) {
@@ -32,9 +40,22 @@ const productController = {
       };
       // 把 _id 轉成字串型態
       product._id = product._id.toString();
+      // 麵包屑
+      const breadcrumbs = [
+        { icon: 'fa-solid fa-store', url: '/' }, // 商店 → 首頁
+        {
+          label: '全部商品',
+          url: '/products'
+        },
+        {
+          label: product.name,
+          active: true
+        }
+      ]
       // 4. 找到商品 → render 頁面，傳入 product
       res.render('product', {
-        product
+        product,
+        breadcrumbs
       })
 
     } catch (err) {

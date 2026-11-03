@@ -1,0 +1,24 @@
+<nav aria-label="breadcrumb">
+  <div class="breadcrumb-wrapper">
+    <ol class="breadcrumb">
+      {{#each breadcrumbs}}
+      {{!-- 每個物件代表一層麵包屑（首頁、分類、搜尋結果）--}}
+      <li class="breadcrumb-item {{#if this.active}}active {{/if}}" {{#if this.active}}aria-current="page" {{/if}}>
+        {{!-- 判斷是否有連結 --}}
+        {{#if this.url}}
+        <a href="{{this.url}}">
+          {{#if this.icon}} <i class="{{this.icon}}"></i>{{/if}}
+          {{this.label}}
+        </a>
+        {{else}}
+        {{!-- 判斷是否有 icon --}}
+        {{#if this.icon}}<i class="{{this.icon}}"></i> {{/if}}
+        {{this.label}}
+        {{/if}}
+      </li>
+      {{/each}}
+    </ol>
+
+
+  </div>
+</nav>
