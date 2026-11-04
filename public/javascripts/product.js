@@ -25,3 +25,20 @@ if (mainImage && thumbs.length > 0) {
     })
   })
 }
+// 規格選取 active 
+const optionGroups = document.querySelectorAll('.product-info__option');
+optionGroups.forEach((group) => {
+  const buttons = group.querySelectorAll('.option-btn');
+  // 預設選中 
+  if (buttons.length > 0) {
+    buttons[0].classList.add('active')
+  };
+  buttons.forEach((button) => {
+    button.addEventListener('click', () => {
+      buttons.forEach((item) => {
+        item.classList.remove('active')
+      });
+      button.classList.add('active');
+    })
+  })
+})

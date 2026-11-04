@@ -136,17 +136,52 @@
 }
 
 .option-btn {
-  min-width: 70px;
-  padding: 8px 12px;
-
+  min-width: 72px;
+  padding: 0px 12px;
+  height: 42px;
   border: 1px solid #ddd;
   background: #fff;
-
   transition: .3s;
+  position: relative;
+  align-items: center;
+  justify-content: center;
 }
 
 .option-btn:hover {
   border-color: #005bac;
+}
+
+.option-btn.active {
+  border: 2px solid #ff4d88;
+  color: #ff4d88;
+}
+
+/* 三角形 */
+.option-btn.active::before {
+  content: "";
+
+  position: absolute;
+  right: 0;
+  bottom: 0;
+
+  border-style: solid;
+  border-width: 0 0 16px 16px;
+  border-color: transparent transparent #ff4d88 transparent;
+}
+
+/* 截圖那種右下角打勾 */
+.option-btn.active::after {
+  content: "✓";
+
+  position: absolute;
+  right: -1px;
+  bottom: -3px;
+
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+
+  z-index: 2;
 }
 
 /* 數量選擇器 */
