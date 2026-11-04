@@ -11,12 +11,12 @@
           <div class="product-info__image">
             <!-- 大圖 -->
             <div class="product-info__image-main">
-              <img src="{{product.images.[0]}}" alt="{{product.name}}">
+              <img id="main-product-image" src="{{product.images.[0]}}" alt="{{product.name}}">
             </div>
             <!-- 縮圖 -->
             <div class="product-info__image-gallery">
               {{#each product.images}}
-              <button class="product-info__thumb">
+              <button class="product-info__thumb" data-image="{{this}}">
                 <img src="{{this}}" alt="">
               </button>
               {{/each}}

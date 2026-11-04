@@ -28,6 +28,10 @@
   display: block;
 }
 
+.product-info__thumb.active {
+  border: 2px solid #005bac;
+}
+
 /*  商品資訊 */
 .product-info,
 .addon-section,
