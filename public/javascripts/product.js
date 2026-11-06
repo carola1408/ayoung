@@ -42,3 +42,40 @@ optionGroups.forEach((group) => {
     })
   })
 })
+// 數量選擇器
+// 第一步：抓元素
+const minusBtn = document.querySelector('.minus');
+const plusBtn = document.querySelector('.plus');
+const qtyInput = document.querySelector('.qty-input');
+// 建立一個更新按鈕狀態的函式
+function updateQuantityButtonState() {
+  const quantity = parseInt(qtyInput.value);
+  if (quantity <= 1) {
+    minusBtn.classList.add('disabled');
+  } else {
+    minusBtn.classList.remove('disabled');
+  } 
+};
+
+if (minusBtn && plusBtn && qtyInput) {
+  updateQuantityButtonState();
+  // 第二步：加號功能
+  plusBtn.addEventListener('click', () => {
+    // 讀取數量輸入框的值，並把字串轉成整數
+    let currentValue = parseInt(qtyInput.value);
+    if (currentValue < 999) {
+      qtyInput.value = currentValue + 1
+    };
+    updateQuantityButtonState();
+  });
+  // 第三步：減號功能
+  minusBtn.addEventListener('click', () => {
+    // 讀取數量輸入框的值，並把字串轉成整數
+    let currentValue = parseInt(qtyInput.value);
+    if (currentValue > 1) {
+      qtyInput.value = currentValue - 1
+    };
+    updateQuantityButtonState();
+  });
+}
+
