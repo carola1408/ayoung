@@ -20,7 +20,8 @@ const homeController = {
       return res.render('home', {
         newProducts,
         popularProducts,
-        featuredProducts
+        featuredProducts,
+        isHomePage: true
       })
     } catch (err) {
       console.error(err);

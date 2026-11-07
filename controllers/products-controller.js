@@ -20,7 +20,8 @@ const productController = {
       ]
       res.render('products', {
         products: productWithId,
-        breadcrumbs
+        breadcrumbs,
+        isProductsPage: true
       })
 
     } catch (err) {
@@ -55,7 +56,8 @@ const productController = {
       // 4. 找到商品 → render 頁面，傳入 product
       res.render('product', {
         product,
-        breadcrumbs
+        breadcrumbs,
+        isProductsPage: true
       })
 
     } catch (err) {
