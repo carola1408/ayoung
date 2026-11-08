@@ -3,17 +3,23 @@ const express = require('express');
 const router = express.Router();
 //新增，載入 controller
 const homeController = require('../controllers/home-controller');
-const productController = require('../controllers/products-controller')
+const productController = require('../controllers/products-controller');
+const cartController = require('../controllers/cart-controller')
+
 //新增這行，載入 admin.js
 const admin = require('./modules/admin')
 
 // 準備引入路由模組
+// 購物車
+router.post('/add', cartController.addCart);
 // 商品資訊
 router.get('/products/:id', productController.getProduct)
 
 // 商品列表頁
 router.get('/products', productController.getProducts)
+// 後台
 router.use('/admin', admin);
+
 //前台首頁
 router.get('/', homeController.getHome);
 

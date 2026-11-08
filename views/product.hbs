@@ -86,9 +86,13 @@
             {{!-- 購物按鈕 --}}
             <div id="cart-container">
               <div class="action-buttons">
-                <button class="btn-cart" data-id="{{product._id}}">
-                  <i class="fa-solid fa-cart-shopping"></i> 加入購物車
-                </button>
+                <form action="/add" method="POST">
+                  <input type="hidden" name="productId" value="{{product._id}}">
+                  <button type="submit" class="btn-cart">
+                    <i class="fa-solid fa-cart-shopping"></i> 加入購物車
+                  </button>
+                </form>
+
                 <button class="btn-buy" data-id="{{product._id}}">
                   立即購買
                 </button>

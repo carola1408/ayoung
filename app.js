@@ -1,5 +1,6 @@
 // 載入 express 並建構應用程式伺服器
 const express = require('express');
+const session = require('express-session');
 const routes = require('./routes');
 const handlebarsHelpers = require('./helpers/handlebars-helpers')
 // 使用了新版的express-handlebars
@@ -19,6 +20,14 @@ app.set('view engine', 'hbs');
 
 // setting static files 靜態檔案設定要放在路由之前
 app.use(express.static('public'));
+// 用 app.use 規定每一筆請求都需要透過 body-parser 進行前置處理
+app.use(express.urlencoded({ extended: true }));
+// Session
+app.use(session({
+  secret: 'secret',
+  resave: false,
+  saveUninitialized: true
+}))
 
 //設定路由
 app.use(routes)

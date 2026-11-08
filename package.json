@@ -20,6 +20,7 @@
     "dayjs": "^1.11.23",
     "express": "^5.2.1",
     "express-handlebars": "^9.0.1",
+    "express-session": "^1.19.0",
     "mongoose": "^9.9.3",
     "mysql2": "^3.23.3",
     "node-cron": "^4.6.0",
