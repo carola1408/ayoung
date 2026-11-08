@@ -1,0 +1,10 @@
+<h1>我的購物車</h1>
+{{!-- 先檢查購物車有沒有商品 --}}
+{{#if cartProducts.length}}
+{{!-- 把購物車商品一筆一筆顯示出來 --}}
+{{#each cartProducts}}
+<p>{{this.name}}</p>
+{{/each}}
+{{else}}
+<p>購物車目前沒有商品</p>
+{{/if}}
