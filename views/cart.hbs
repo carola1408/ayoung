@@ -1,10 +1,59 @@
-<h1>我的購物車</h1>
-{{!-- 先檢查購物車有沒有商品 --}}
-{{#if cartProducts.length}}
-{{!-- 把購物車商品一筆一筆顯示出來 --}}
-{{#each cartProducts}}
-<p>{{this.name}}</p>
-{{/each}}
-{{else}}
-<p>購物車目前沒有商品</p>
-{{/if}}
+<section class="cart">
+
+  <h1>我的購物車</h1>
+
+  {{#if cartProducts.length}}
+
+  <div class="cart-list">
+
+    {{#each cartProducts}}
+
+    <div class="cart-item">
+
+      <div class="cart-item-image">
+        <img src="{{this.images.[0]}}" alt="{{this.name}}">
+
+      </div>
+
+      <div class="cart-item-content">
+
+        <h3>{{this.name}}</h3>
+
+      </div>
+
+      <div class="cart-item-price">
+        NT${{this.price}}
+      </div>
+
+
+      <select class="quantity-select">
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+      </select>
+
+      <div class="cart-item-subtotal">
+        NT${{this.price}}
+      </div>
+
+      <div class="cart-item-delete">
+        <i class="fa-solid fa-trash-can"></i>
+      </div>
+
+    </div>
+
+    {{/each}}
+
+  </div>
+
+  {{else}}
+
+  <div class="empty-cart">
+    <p>購物車目前沒有商品</p>
+  </div>
+
+  {{/if}}
+
+</section>

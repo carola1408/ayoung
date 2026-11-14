@@ -1,0 +1,35 @@
+/* 購物車項目 */
+.cart-item {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  border-bottom: 1px solid #e5e5e5;
+  padding: 24px 0;
+}
+
+/* 圖片 */
+.cart-item-image img {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+}
+
+/* 內容 */
+.cart-item-content {
+  flex: 1;
+}
+
+/* 價格 */
+.cart-item-price {
+  width: 120px;
+}
+
+/* 數量 */
+.quantity-select {
+  width: 60px;
+  height: 36px;
+  text-align: center;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+}

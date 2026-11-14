@@ -13,6 +13,7 @@ const cartController = {
         const product = await Product
           .findById(item.productId)
           .lean();
+
         //  如果查得到
         if (product) {
           // 加入 cartProducts 陣列
