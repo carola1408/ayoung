@@ -35,8 +35,9 @@
       </select>
 
       <div class="cart-item-subtotal">
-        NT${{this.price}}
+        NT${{this.subtotal}}
       </div>
+
 
       <div class="cart-item-delete">
         <i class="fa-solid fa-trash-can"></i>
@@ -45,7 +46,26 @@
     </div>
 
     {{/each}}
+    <div class="cart-summary">
+      <p>
+        商品總數：
+        {{cartProducts.length}} 件
+      </p>
+      <h3>
+        總金額：
+        NT${{totalAmount}}
+      </h3>
+      <div class="cart-summary-action">
+        <button type="button" class="btn-continue-shopping" onclick="location.href='/products'">
+          繼續購物
+        </button>
 
+        <button type="button" class="btn-checkout">
+          前往結帳
+        </button>
+      </div>
+
+    </div>
   </div>
 
   {{else}}

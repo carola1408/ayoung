@@ -33,3 +33,38 @@
   border-radius: 4px;
   font-size: 16px;
 }
+
+/*  總金額 */
+.cart-summary {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid #ddd;
+}
+
+.cart-summary-action {
+  display: flex;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.btn-continue-shopping {
+  width: 140px;
+  height: 44px;
+  border-radius: 4px;
+  background-color: #a266b4;
+  color: #fff;
+  cursor: pointer;
+}
+
+.btn-checkout {
+  width: 140px;
+  height: 44px;
+  border: none;
+  border-radius: 4px;
+  background-color: #ff7f50;
+  color: #fff;
+  cursor: pointer;
+}

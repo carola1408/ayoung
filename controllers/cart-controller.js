@@ -5,8 +5,10 @@ const cartController = {
     try {
       // 從 Session 取得 購物車資料
       const cart = req.session.cart || []
-      // 建立一個空陣列。
+      // 收集商品資料。
       const cartProducts = [];
+      // 收集商品金額總和
+      let totalAmount = 0;
       // 把購物車中的每一筆商品拿出來處理
       for (const item of cart) {
         // 到 Product 資料庫查詢商品
@@ -16,15 +18,25 @@ const cartController = {
 
         //  如果查得到
         if (product) {
+          // 先算每筆商品的小計：
+          const subtotal = product.price * item.quantity;
+          // 加總：
+          totalAmount += subtotal;
           // 加入 cartProducts 陣列
           cartProducts.push({
             ...product,
-            quantity: item.quantity
-          }
-          );
+            subtotal,
+
+
+          });
         }
       }
-      res.render('cart', { cartProducts });
+      // 傳給 View
+      res.render('cart', {
+        cartProducts,
+        totalAmount
+
+      });
     } catch (err) {
       console.error(err);
       next(err);
