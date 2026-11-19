@@ -5,6 +5,8 @@ const routes = require('./routes');
 const handlebarsHelpers = require('./helpers/handlebars-helpers')
 // 使用了新版的express-handlebars
 const { engine } = require('express-handlebars');
+// 引入套件 method-override
+const methodOverride = require('method-override');
 const db = require('./config/mongoose');
 const app = express();
 
@@ -22,6 +24,8 @@ app.set('view engine', 'hbs');
 app.use(express.static('public'));
 // 用 app.use 規定每一筆請求都需要透過 body-parser 進行前置處理
 app.use(express.urlencoded({ extended: true }));
+// 使用 method-override
+app.use(methodOverride('_method'))
 // Session
 app.use(session({
   secret: 'secret',

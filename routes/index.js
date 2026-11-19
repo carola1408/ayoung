@@ -10,10 +10,14 @@ const cartController = require('../controllers/cart-controller')
 const admin = require('./modules/admin')
 
 // 準備引入路由模組
-// 新增商品到購物車
-router.post('/cart', cartController.postCart);
+
+
 // 購物車頁面
 router.get('/cart', cartController.getCart);
+// 新增商品到購物車
+router.post('/cart', cartController.postCart);
+// 修改數量到購物車
+router.patch('/cart/:id', cartController.patchCart);
 // 商品資訊
 router.get('/products/:id', productController.getProduct)
 

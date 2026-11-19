@@ -25,6 +25,7 @@ const cartController = {
           // 加入 cartProducts 陣列
           cartProducts.push({
             ...product,
+            quantity: item.quantity,
             subtotal,
 
 
@@ -56,6 +57,37 @@ const cartController = {
       });
       console.log(req.session.cart);
       res.redirect('/cart');
+    } catch (err) {
+      console.error(err);
+      next(err);
+    }
+  },
+  // 修改數量到購物車
+  patchCart: async (req, res, next) => {
+    try {
+      // 取得商品 id(我要修改哪個商品)
+      const productId = req.params.id;
+      // 取得新的數量(要改成多少數量)
+      const quantity = Number(req.body.quantity);
+      // 如果 quantity 不合法直接回購物車
+      if (!quantity || quantity < 1) {
+        return res.redirect('/cart')
+      };
+      // 取得 Session Cart
+      const cart = req.session.cart || [];
+
+
+      // 找到那筆商品
+      const cartItem = cart.find(
+        item => item.productId === productId
+      );
+      // 修改 quantity
+      if (cartItem) {
+        cartItem.quantity = quantity
+      };
+      console.log(req.session.cart);
+      // 重新導向
+      res.redirect('/cart')
     } catch (err) {
       console.error(err);
       next(err);
