@@ -55,7 +55,6 @@ const cartController = {
         productId: req.body.productId,
         quantity: 1
       });
-      console.log(req.session.cart);
       res.redirect('/cart');
     } catch (err) {
       console.error(err);
@@ -85,9 +84,28 @@ const cartController = {
       if (cartItem) {
         cartItem.quantity = quantity
       };
-      console.log(req.session.cart);
+
       // 重新導向
       res.redirect('/cart')
+    } catch (err) {
+      console.error(err);
+      next(err);
+    }
+  },
+  // 刪除購物車數量
+  deleteCart: async (req, res, next) => {
+    try {
+      // 取得商品 id(我要修改哪個商品)
+      const productId = req.params.id;
+      // 從 Session 取得 購物車資料
+      const cart = req.session.cart || []
+      // 把不是當前商品的資料全部留下來
+      req.session.cart = req.session.cart.filter(
+        item => item.productId !== productId
+      );
+      // 重新導向
+      res.redirect('/cart')
+
     } catch (err) {
       console.error(err);
       next(err);

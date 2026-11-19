@@ -68,3 +68,13 @@
   color: #fff;
   cursor: pointer;
 }
+
+/*  垃圾桶 */
+.cart-item-delete {
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: pointer;
+  font-size: 20px;
+  color: #666;
+}

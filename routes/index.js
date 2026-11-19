@@ -18,6 +18,8 @@ router.get('/cart', cartController.getCart);
 router.post('/cart', cartController.postCart);
 // 修改數量到購物車
 router.patch('/cart/:id', cartController.patchCart);
+// 刪除購物車數量
+router.delete('/cart/:id', cartController.deleteCart);
 // 商品資訊
 router.get('/products/:id', productController.getProduct)
 
