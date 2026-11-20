@@ -1,7 +1,7 @@
-<div class="col-md-3 col-6 mb-4">
+<div class="product-card col-md-3 col-6 mb-4">
   <!-- 商品連結區塊 -->
   {{!-- 商品詳細頁 --}}
-  <a href="/products/{{this._id}}" class="product-card">
+  <a href="/products/{{this._id}}">
     <img src="{{this.images.[0]}}" alt="{{this.name}}" class="product-img">
     <h4 class="product-title">【{{this.brand}}】{{this.name}}</h4>
     <p class="product-price">
@@ -9,5 +9,12 @@
     </p>
   </a>
   <!-- 購物車按鈕獨立出來 -->
-  <button class="cart-icon" aria-label="加入購物車"><i class="fa-duotone fa-solid fa-cart-shopping"></i></button>
+  <form action="/cart" method="POST" class="cart-form">
+    <input type="hidden" name="productId" value="{{this._id}}">
+    <button type="submit" class="cart-icon" aria-label="加入購物車"><i
+        class="fa-duotone fa-solid fa-cart-shopping"></i></button>
+  </form>
+
+
+
 </div>

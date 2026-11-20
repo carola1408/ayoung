@@ -191,12 +191,20 @@
 }
 
 /* 購物車按鈕 */
+.cart-form {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  margin: 0;
+
+}
+
 .cart-icon {
   position: absolute;
   /* 定位設定 */
-  top: 12rem;
+  top: 11rem;
   /* 改成 bottom，固定在卡片下方 */
-  right: 1.5rem;
+  right: 0.4rem;
   /* 距離右邊 */
   background-color: #F17C67;
   color: #fff;
@@ -211,4 +219,5 @@
   z-index: 2;
   border: none;
   /* 移除邊框 */
+
 }
