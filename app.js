@@ -33,6 +33,19 @@ app.use(session({
   saveUninitialized: true
 }))
 
+// 購物車 Badge
+app.use((req, res, next) => {
+  // 從 Session 取得 購物車資料
+  const cart = req.session.cart || []
+  // 計算購物車總數量
+  const cartCount = cart.reduce(
+    (sum, item) => sum + item.quantity,
+    0
+  );
+  // 提供給所有 hbs 使用
+  res.locals.cartCount = cartCount;
+  next();
+})
 //設定路由
 app.use(routes)
 
