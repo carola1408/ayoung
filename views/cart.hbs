@@ -26,15 +26,10 @@
 
       <form action="/cart/{{this._id}}?_method=PATCH" method="post">
         <select name="quantity" class="quantity-select" onchange="this.form.submit()">
-          {{!-- 告訴瀏覽器：這個 option 是目前預設選中的選項 --}}
-          <option selected>
-            {{this.quantity}}
-          </option>
-          <option value="1">1</option>
-          <option value="2">2</option>
-          <option value="3">3</option>
-          <option value="4">4</option>
-          <option value="5">5</option>
+          {{#each (range 1 999)}}
+          <option value="{{this}}" {{#if (eq ../quantity this)}} selected {{/if}}>
+            {{this}}</option>
+          {{/each}}
         </select>
       </form>
 
