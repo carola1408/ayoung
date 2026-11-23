@@ -44,6 +44,7 @@ app.use((req, res, next) => {
   );
   // 提供給所有 hbs 使用
   res.locals.cartCount = cartCount;
+  // 繼續執行下一個 Middleware 或 Controller
   next();
 })
 //設定路由
