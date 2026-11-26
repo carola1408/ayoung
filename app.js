@@ -1,5 +1,6 @@
 // 載入 express 並建構應用程式伺服器
 const express = require('express');
+const flash = require('connect-flash')
 const session = require('express-session');
 const routes = require('./routes');
 const handlebarsHelpers = require('./helpers/handlebars-helpers')
@@ -13,7 +14,7 @@ const app = express();
 
 //設定 port
 const port = process.env.PORT || 3000;
-
+const SESSION_SECRET = 'secret'
 
 // 註冊 Handlebars 樣板引擎，並指定副檔名為 .hbs
 app.engine('hbs', engine({ defaultLayout: 'main', extname: '.hbs', helpers: handlebarsHelpers }));
@@ -25,14 +26,15 @@ app.use(express.static('public'));
 // 用 app.use 規定每一筆請求都需要透過 body-parser 進行前置處理
 app.use(express.urlencoded({ extended: true }));
 // 使用 method-override
-app.use(methodOverride('_method'))
+app.use(methodOverride('_method'));
 // Session
 app.use(session({
-  secret: 'secret',
+  secret: SESSION_SECRET,
   resave: false,
-  saveUninitialized: true
-}))
-
+  saveUninitialized: false
+}));
+// 掛載套件
+app.use(flash());
 // 購物車 Badge
 app.use((req, res, next) => {
   // 從 Session 取得 購物車資料
@@ -44,6 +46,9 @@ app.use((req, res, next) => {
   );
   // 提供給所有 hbs 使用
   res.locals.cartCount = cartCount;
+  // 訊息
+  res.locals.success_messages = req.flash('success_messages')  // 設定 success_msg 訊息
+  res.locals.error_messages = req.flash('error_messages')  // 設定 warning_msg 訊息
   // 繼續執行下一個 Middleware 或 Controller
   next();
 })

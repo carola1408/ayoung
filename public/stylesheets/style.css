@@ -10,6 +10,7 @@
 @import url('components/component-category.css');
 @import url('components/component-footer.css');
 @import url('components/component-breadcrumb.css');
+@import url('components/component-toast.css');
 
 /* pages */
 @import url('pages/page-home.css');

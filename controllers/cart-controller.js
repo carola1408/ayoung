@@ -69,8 +69,11 @@ const cartController = {
           quantity: 1
         });
       }
-
-
+      // 訊息
+      req.flash(
+        'success_messages',
+        '商品已加入購物車'
+      );
       res.redirect('/cart');
     } catch (err) {
       console.error(err);

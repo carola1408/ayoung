@@ -1,4 +1,5 @@
 <section class="product-detail">
+  <!-- Start 1 商品資訊卡-->
   <div class="container">
     <!-- 麵包屑 -->
     <div class="breadcrumb-area">
@@ -64,15 +65,13 @@
               </div>
               <div class="product-info__values">
                 {{# each values}}
-                <button class="option-btn">
+                <button type="button" class="option-btn" data-type="{{../type}}" data-value="{{this}}">
                   {{this}}
                 </button>
                 {{/each}}
               </div>
             </div>
             {{/if}}
-
-
             {{/each}}
             {{!-- 數量選擇器 --}}
             <div class="quantity-block">
@@ -86,8 +85,13 @@
             {{!-- 購物按鈕 --}}
             <div id="cart-container">
               <div class="action-buttons">
-                <form action="/cart" method="POST">
+                <form id="cart-form" data-has-options="{{hasOptions product.options}}" action="/cart" method="POST">
                   <input type="hidden" name="productId" value="{{product._id}}">
+                  <input type="hidden" name="selectedColor" id="selectedColor">
+
+                  <input type="hidden" name="selectedStyle" id="selectedStyle">
+
+                  <input type="hidden" name="selectedSize" id="selectedSize">
                   <button type="submit" class="btn-cart">
                     <i class="fa-solid fa-cart-shopping"></i> 加入購物車
                   </button>
@@ -126,8 +130,18 @@
 
     </div>
   </div>
-  <!-- Start 1 商品資訊卡-->
-
-
   <!-- End  1 商品資訊卡-->
+  <!-- Start 2 提示框-->
+  <div class="spec-warning-modal" id="specWarningModal">
+    <div class="spec-warning-content">
+
+      <div class="spec-warning-icon">
+        <i class="fa-solid fa-circle-exclamation"></i>
+      </div>
+      <div class="spec-warning-text">
+        請選擇規格
+      </div>
+    </div>
+  </div>
+  <!-- End  2 提示框-->
 </section>

@@ -1,0 +1,94 @@
+/* 訊息 */
+.toast-overlay {
+  position: fixed;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100vh;
+
+  background: rgba(0, 0, 0, 0.5);
+
+  display: flex;
+
+  justify-content: center;
+  align-items: center;
+
+  z-index: 9999;
+
+}
+
+.toast-success {
+
+  background: white;
+
+  padding: 20px 30px;
+
+  border-radius: 10px;
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  font-size: 1rem;
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, .2);
+}
+
+.toast-success i {
+  color: #28a745;
+  font-size: 2rem;
+}
+
+/* 背景遮罩： */
+.spec-warning-modal {
+  display: none;
+
+  position: fixed;
+  inset: 0;
+
+  background: rgba(0, 0, 0, 0.4);
+
+  justify-content: center;
+  align-items: center;
+
+  z-index: 9999;
+}
+
+/* 提示框： */
+.spec-warning-content {
+  background: #fff;
+  width: 280px;
+  padding: 24px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* 圖示： */
+.spec-warning-icon {
+  color: #e74c3c;
+  font-size: 2rem;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* 文字： */
+.spec-warning-text {
+  display: flex;
+  align-items: center;
+  color: #444;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.spec-warning-content {
+  min-height: 90px;
+}

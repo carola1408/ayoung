@@ -21,6 +21,7 @@
     <!-- Start main -->
     <main role="main">
       <div class="container">
+        {{> messages}}
         {{!-- 這個三花括可以抽換成其他的 HTML 內容。 --}}
         {{{ body }}}
       </div>
@@ -39,6 +40,7 @@
   <script src="/javascripts/popper.js"></script>
   <script src="/javascripts/bootstrap.js"></script>
   <script src="/javascripts/product.js"></script>
+  <script src="/javascripts/toast.js"></script>
 </body>
 
 </html>

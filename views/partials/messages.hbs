@@ -1,0 +1,20 @@
+{{#if error_messages}}
+<div class="alert alert-danger alert-dismissible fade show" role="alert">
+  {{ error_messages }}
+  <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+</div>
+{{/if}}
+{{#if success_messages}}
+<div class="toast-overlay">
+  <div class="toast-success">
+    <i class="fa-solid fa-circle-check"></i>
+    {{success_messages}}
+  </div>
+</div>
+{{/if}}
+{{#if warning_msg}}
+<div class="alert alert-warning alert-dismissible fade show" role="alert">
+  {{ warning_msg }}
+  <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+</div>
+{{/if}}
