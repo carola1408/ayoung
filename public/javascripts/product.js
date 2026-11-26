@@ -29,16 +29,64 @@ if (mainImage && thumbs.length > 0) {
 // 規格選取 active 
 const optionGroups = document.querySelectorAll('.product-info__option');
 optionGroups.forEach((group) => {
-  const buttons = group.querySelectorAll('.option-btn');
+
+  const buttons =
+    group.querySelectorAll('.option-btn');
+
+  // 單一規格自動選取
+  if (buttons.length === 1) {
+    buttons[0].classList.add('active');
+    const type =
+      buttons[0].dataset.type;
+    const value =
+      buttons[0].dataset.value;
+    if (type === '顏色') {
+      document.querySelector('#selectedColor').value =
+        value;
+    }
+    if (type === '款式') {
+      document.querySelector('#selectedStyle').value =
+        value;
+    }
+    if (type === '尺寸') {
+      document.querySelector('#selectedSize').value =
+        value;
+    }
+  }
+
   buttons.forEach((button) => {
+
     button.addEventListener('click', () => {
+
       buttons.forEach((item) => {
-        item.classList.remove('active')
+        item.classList.remove('active');
       });
+
       button.classList.add('active');
-    })
-  })
-})
+      const type =
+        button.dataset.type;
+      const value =
+        button.dataset.value;
+      if (type === '顏色') {
+        document.querySelector('#selectedColor').value =
+          value;
+      }
+
+      if (type === '款式') {
+        document.querySelector('#selectedStyle').value =
+          value;
+      }
+
+      if (type === '尺寸') {
+        document.querySelector('#selectedSize').value =
+          value;
+      }
+    });
+
+
+  });
+
+});
 // 數量選擇器
 // 第一步：抓元素
 const minusBtn = document.querySelector('.minus');
