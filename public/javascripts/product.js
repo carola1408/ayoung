@@ -82,8 +82,6 @@ optionGroups.forEach((group) => {
           value;
       }
     });
-
-
   });
 
 });
@@ -124,15 +122,15 @@ if (minusBtn && plusBtn && qtyInput) {
   });
 }
 //點擊規格寫入 hidden input
-const optionButtons = document.querySelectorAll('.option-btn');
-const selectedStyleInput = document.querySelector('#selectedStyle');
-if (selectedStyleInput) {
-  optionButtons.forEach(button => {
-    button.addEventListener('click', () => {
-      selectedStyleInput.value = button.dataset.value;
-    });
-  });
-};
+// const optionButtons = document.querySelectorAll('.option-btn');
+// const selectedStyleInput = document.querySelector('#selectedStyle');
+// if (selectedStyleInput) {
+//   optionButtons.forEach(button => {
+//     button.addEventListener('click', () => {
+//       selectedStyleInput.value = button.dataset.value;
+//     });
+//   });
+// };
 // ===== Toast =====
 // 顯示規格提醒 Modal
 function showToast(message) {
@@ -152,9 +150,21 @@ const form =
 form.addEventListener('submit', (event) => {
 
   const selectedStyle =
-    document.querySelector('#selectedStyle').value;
+    document.querySelector('#selectedStyle')?.value;
 
-  if (!selectedStyle) {
+  const selectedSize =
+    document.querySelector('#selectedSize')?.value;
+
+  const hasStyleOptions =
+    document.querySelectorAll('[data-type="款式"]').length > 1;
+
+  const hasSizeOptions =
+    document.querySelectorAll('[data-type="尺寸"]').length > 1;
+
+  if (
+    (hasStyleOptions && !selectedStyle) ||
+    (hasSizeOptions && !selectedSize)
+  ) {
 
     event.preventDefault();
 
