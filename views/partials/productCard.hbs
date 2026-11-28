@@ -9,12 +9,14 @@
     </p>
   </a>
   <!-- 購物車按鈕獨立出來 -->
-  <form action="/cart" method="POST" class="cart-form">
+  {{!-- <form action="/cart" method="POST" class="cart-form">
     <input type="hidden" name="productId" value="{{this._id}}">
     <button type="submit" class="cart-icon" aria-label="加入購物車"><i
         class="fa-duotone fa-solid fa-cart-shopping"></i></button>
-  </form>
+  </form> --}}
 
-
+  <a href="/products/{{this._id}}" class="cart-icon" aria-label="選擇商品規格">
+    <i class="fa-duotone fa-solid fa-cart-shopping"></i>
+  </a>
 
 </div>
