@@ -121,40 +121,41 @@ if (minusBtn && plusBtn && qtyInput) {
     updateQuantityButtonState();
   });
 }
-//點擊規格寫入 hidden input
-// const optionButtons = document.querySelectorAll('.option-btn');
-// const selectedStyleInput = document.querySelector('#selectedStyle');
-// if (selectedStyleInput) {
-//   optionButtons.forEach(button => {
-//     button.addEventListener('click', () => {
-//       selectedStyleInput.value = button.dataset.value;
-//     });
-//   });
-// };
+
 // ===== Toast =====
 // 顯示規格提醒 Modal
+// 用途：當使用者未完成規格選擇時顯示提醒
 function showToast(message) {
+  // 取得提示框容器
   const modal =
     document.querySelector('#specWarningModal');
+  // 取得提示文字區域
   const text = document.querySelector('.spec-warning-text');
+  // 更新提示文字
   text.textContent = message;
+  // 顯示 Modal
   modal.style.display = 'flex';
+  // 2 秒後自動關閉
   setTimeout(() => {
     modal.style.display = 'none';
   }, 2000);
 }
 // ===== 規格驗證 =====
+// 取得加入購物車表單
 const form =
   document.querySelector('#cart-form');
 
 form.addEventListener('submit', (event) => {
-
+  // 取得目前選擇的款式
   const selectedStyle =
     document.querySelector('#selectedStyle')?.value;
-
+  // 取得目前選擇的尺寸
   const selectedSize =
     document.querySelector('#selectedSize')?.value;
+  // 判斷是否存在多個款式選項
+  // >1 代表需要由使用者自行選擇
 
+  // 判斷是否存在多個尺寸選項
   const hasStyleOptions =
     document.querySelectorAll('[data-type="款式"]').length > 1;
 
@@ -165,9 +166,9 @@ form.addEventListener('submit', (event) => {
     (hasStyleOptions && !selectedStyle) ||
     (hasSizeOptions && !selectedSize)
   ) {
-
+    // 阻止表單送出
     event.preventDefault();
-
+    // 顯示提示訊息
     showToast('請先選擇商品規格');
 
     return;
