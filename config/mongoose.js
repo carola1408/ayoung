@@ -7,11 +7,11 @@ if (process.env.NODE_ENV !== 'production') {
   require('dotenv').config();
 }
 
-console.log(
-  'MONGODB_URI:',
-  process.env.MONGODB_URI
-);
+
 // 設定連線到 mongoDB
+if (!process.env.MONGODB_URI) {
+  console.error('缺少環境變數 MONGODB_URI，請檢查設定');
+}
 mongoose.connect(process.env.MONGODB_URI, {
   maxPoolSize: 10,
   minPoolSize: 2
