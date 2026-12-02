@@ -87,6 +87,7 @@
               <div class="action-buttons">
                 <form id="cart-form" data-has-options="{{hasOptions product.options}}" action="/cart" method="POST">
                   <input type="hidden" name="productId" value="{{product._id}}">
+                  <input type="hidden" class="qty-input" name="quantity" id="cartQuantity" value="1">
                   <input type="hidden" name="selectedColor" id="selectedColor">
 
                   <input type="hidden" name="selectedStyle" id="selectedStyle">

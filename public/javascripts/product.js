@@ -104,11 +104,15 @@ if (minusBtn && plusBtn && qtyInput) {
   updateQuantityButtonState();
   // 第二步：加號功能
   plusBtn.addEventListener('click', () => {
+
+
     // 讀取數量輸入框的值，並把字串轉成整數
     let currentValue = parseInt(qtyInput.value);
     if (currentValue < 999) {
       qtyInput.value = currentValue + 1
+      document.querySelector('#cartQuantity').value = qtyInput.value;
     };
+
     updateQuantityButtonState();
   });
   // 第三步：減號功能
@@ -117,6 +121,7 @@ if (minusBtn && plusBtn && qtyInput) {
     let currentValue = parseInt(qtyInput.value);
     if (currentValue > 1) {
       qtyInput.value = currentValue - 1
+      document.querySelector('#cartQuantity').value = qtyInput.value;
     };
     updateQuantityButtonState();
   });

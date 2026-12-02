@@ -9,6 +9,8 @@ const cartController = {
       const cartProducts = [];
       // 收集商品金額總和
       let totalAmount = 0;
+      // 收集商品數總和
+      let totalQuantity = 0;
       // 把購物車中的每一筆商品拿出來處理
       for (const item of cart) {
         // 到 Product 資料庫查詢商品
@@ -22,6 +24,7 @@ const cartController = {
           const subtotal = product.price * item.quantity;
           // 加總：
           totalAmount += subtotal;
+          totalQuantity += item.quantity;
           // 加入 cartProducts 陣列
           cartProducts.push({
             ...product,
@@ -35,8 +38,8 @@ const cartController = {
       // 傳給 View
       res.render('cart', {
         cartProducts,
-        totalAmount
-
+        totalAmount,
+        totalQuantity
       });
     } catch (err) {
       console.error(err);
@@ -55,18 +58,20 @@ const cartController = {
       const cart = req.session.cart;
       // 取得商品 id
       const productId = req.body.productId;
+      // 取得商品數量
+      const quantity = Number(req.body.quantity) || 1;
       // 先看看購物車有沒有這個商品 
       const cartItem = cart.find(
         item => item.productId === productId
       );
       // 判斷有商品
       if (cartItem) {
-        cartItem.quantity += 1;
+        cartItem.quantity += quantity;
       } else {
         // 沒有商品
         cart.push({
           productId,
-          quantity: 1
+          quantity
         });
       }
       // 訊息
