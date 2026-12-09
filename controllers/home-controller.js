@@ -1,4 +1,4 @@
-const Product = require('../models/product');
+const Product = require('../mongo-models/product');
 const homeController = {
   getHome: async (req, res) => {
     try {
