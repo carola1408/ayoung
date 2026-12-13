@@ -1,7 +1,9 @@
 //  載入 Model 設定檔們：
 const db = require('../models');
 const User = db.User;
-console.log(User);
+// 引用 bcrypt
+const bcrypt = require('bcryptjs');
+
 const userController = {
   // 登入
   getLogin: async (req, res, next) => {
@@ -13,6 +15,7 @@ const userController = {
     }
   },
   // 註冊
+  // 拿申請表
   getRegister: async (req, res, next) => {
     try {
       res.render('register');
@@ -21,17 +24,39 @@ const userController = {
       next(err);
     }
   },
+  // 填完申請表送出去
   postRegister: async (req, res, next) => {
     try {
       // 接收註冊表單資料
       const { email, name, phone, password, confirmPassword } = req.body;
-      // 判斷是否重複註冊
-      User.findOne({ email }).then(user => {
-        if (user) {
-          console.log('User 已經存在')
-          res.render('register')
-        }
-      })
+      // 必填驗證
+      if (!email || !name || !phone || !password || !confirmPassword) {
+        return res.render('register');
+      }
+      // 確認密碼一致
+      if (password != confirmPassword) {
+        return res.render('register')
+      };
+      // 檢查使用者是否已經註冊
+      const user = await User.findOne({
+        where: { email }
+      });
+
+      if (user) {
+        console.log('User 已經存在');
+        return res.render('register');
+      }
+      // 用 bcrypt 處理密碼
+      const hash = await bcrypt.hash(password, 10);
+      // 建立會員
+      await User.create({
+        email,
+        name,
+        phone,
+        password: hash,
+        role: 'user'
+      });
+      res.redirect('/users/login');
 
     } catch (err) {
       console.error(err);

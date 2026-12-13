@@ -9,9 +9,14 @@ router.get(
   '/login',
   userController.getLogin
 );
-// 註冊
-router.get('/register',
+// 顯示註冊頁
+router.get(
+  '/register',
   userController.getRegister
 );
+// 送出註冊
+router.post(
+  '/register',
+  userController.postRegister);
 // 匯出路由器
 module.exports = router;
