@@ -7,6 +7,12 @@
             <span class="en">JOIN</span>
             加入會員
           </h1>
+          {{!-- 錯誤訊息提醒 --}}
+          {{#if error}}
+          <div class="alert alert-danger">
+            {{error}}
+          </div>
+          {{/if}}
           <form action="/users/register" method="POST">
             <div class="mb-3">
               <label for="email" class="form-label">

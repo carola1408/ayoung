@@ -31,11 +31,15 @@ const userController = {
       const { email, name, phone, password, confirmPassword } = req.body;
       // 必填驗證
       if (!email || !name || !phone || !password || !confirmPassword) {
-        return res.render('register');
+        return res.render('register', {
+          error: '所有欄位皆為必填'
+        });
       }
       // 確認密碼一致
-      if (password != confirmPassword) {
-        return res.render('register')
+      if (password !== confirmPassword) {
+        return res.render('register', {
+          error: '兩次密碼輸入不一致'
+        })
       };
       // 檢查使用者是否已經註冊
       const user = await User.findOne({
@@ -44,7 +48,9 @@ const userController = {
 
       if (user) {
         console.log('User 已經存在');
-        return res.render('register');
+        return res.render('register', {
+          error: '此 Email 已註冊'
+        });
       }
       // 用 bcrypt 處理密碼
       const hash = await bcrypt.hash(password, 10);
