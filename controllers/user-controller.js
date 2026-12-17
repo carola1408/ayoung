@@ -3,12 +3,22 @@ const db = require('../models');
 const User = db.User;
 // 引用 bcrypt
 const bcrypt = require('bcryptjs');
-
+// 引用 passport
+const passport = require('passport');
 const userController = {
   // 登入
   getLogin: async (req, res, next) => {
     try {
       res.render('login');
+    } catch (err) {
+      console.error(err);
+      next(err);
+    }
+  },
+  postLogin: async (req, res, next) => {
+    try {
+      req.flash('success_msg', '成功登入！')
+      res.redirect('/');
     } catch (err) {
       console.error(err);
       next(err);

@@ -2,6 +2,7 @@
 const express = require('express');
 const flash = require('connect-flash')
 const session = require('express-session');
+const usePassport = require('./config/passport');
 const routes = require('./routes');
 const handlebarsHelpers = require('./helpers/handlebars-helpers')
 // 使用了新版的express-handlebars
@@ -33,6 +34,7 @@ app.use(session({
   resave: false,
   saveUninitialized: false
 }));
+
 // 掛載套件
 app.use(flash());
 // 購物車 Badge
@@ -52,8 +54,10 @@ app.use((req, res, next) => {
   // 繼續執行下一個 Middleware 或 Controller
   next();
 })
+// 呼叫 Passport 函式並傳入 app，這條要寫在路由之前
+usePassport(app);
 //設定路由
-app.use(routes)
+app.use(routes);
 
 
 // 啟動伺服器
