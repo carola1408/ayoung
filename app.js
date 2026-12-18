@@ -56,6 +56,12 @@ app.use((req, res, next) => {
 })
 // 呼叫 Passport 函式並傳入 app，這條要寫在路由之前
 usePassport(app);
+// 設定本地變數 res.locals
+app.use((req, res, next) => {
+  res.locals.isAuthenticated = req.isAuthenticated();// 回傳 true 或 false (若有使用 Passport.js)
+  res.locals.user = req.user;// 傳遞使用者資料
+  next();// 無論有沒有登入，都直接放行！
+});
 //設定路由
 app.use(routes);
 

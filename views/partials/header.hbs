@@ -18,11 +18,20 @@
       <div class="collapse navbar-collapse" id="navbarSupportedContent">
         <div class="right-section d-flex align-items-center">
           <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            {{#if isAuthenticated}}
+            <li class="nav-item"><span class="nav-link">嗨，{{user.name}}</span></li>
+            <li class="nav-item"><a href="/users/logout" class="nav-link">登出</a></li>
+            <li class="nav-item"><a href="#!" class="nav-link">會員中心</a></li>
+            <li class="nav-item"><a href="#!" class="nav-link">查訂單</a></li>
+            <li class="nav-item"><a href="#!" class="nav-link">追蹤清單</a></li>
+            <li class="nav-item"><a href="/cart" class="nav-link">購物車({{cartCount}})</a></li>
+            {{else}}
             <li class="nav-item"><a href="/users/login" class="nav-link">登入</a></li>
             <li class="nav-item"><a href="#!" class="nav-link">會員中心</a></li>
             <li class="nav-item"><a href="#!" class="nav-link">查訂單</a></li>
             <li class="nav-item"><a href="#!" class="nav-link">追蹤清單</a></li>
             <li class="nav-item"><a href="/cart" class="nav-link">購物車({{cartCount}})</a></li>
+            {{/if}}
           </ul>
           <!-- 第二層：商品搜尋 -->
           <form class="d-flex" id="search-form">
