@@ -10,6 +10,8 @@ const cartController = require('../controllers/cart-controller')
 const admin = require('./modules/admin');
 // 引入 users route
 const users = require('./modules/users');
+// 引入 middleware
+const { authenticator } = require('../middleware/auth');
 
 // 準備引入路由模組
 
