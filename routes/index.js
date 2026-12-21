@@ -4,7 +4,8 @@ const router = express.Router();
 //新增，載入 controller
 const homeController = require('../controllers/home-controller');
 const productController = require('../controllers/products-controller');
-const cartController = require('../controllers/cart-controller')
+const cartController = require('../controllers/cart-controller');
+const { generalErrorHandler } = require('../middleware/error-handler')
 
 //新增這行，載入 admin.js
 const admin = require('./modules/admin');
@@ -37,7 +38,7 @@ router.use('/users', users);
 //前台首頁
 router.get('/', homeController.getHome);
 
-
+router.use('/', generalErrorHandler)
 
 // 匯出路由器
 module.exports = router;

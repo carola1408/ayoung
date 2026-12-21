@@ -12,9 +12,7 @@ router.get(
   userController.getLogin
 );
 // 加入 middleware，驗證 request 登入狀態
-router.post('/login', passport.authenticate('local', {
-  failureRedirect: '/users/login'
-}), userController.postLogin);
+router.post('/login', userController.postLogin);
 // 顯示註冊頁
 router.get(
   '/register',

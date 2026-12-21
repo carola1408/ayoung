@@ -15,14 +15,41 @@ const userController = {
       next(err);
     }
   },
-  postLogin: async (req, res, next) => {
-    try {
-      req.flash('success_msg', '成功登入！')
-      res.redirect('/');
-    } catch (err) {
-      console.error(err);
-      next(err);
+  // 登入表單送出
+  postLogin: (req, res, next) => {
+    // 取得登入表單資料
+    const { email, password } = req.body;
+
+    // 必填欄位驗證
+    if (!email || !password) {
+      // 修正 1：'login' 後面改成逗號
+      return res.render('login', {
+        error: '請輸入帳號與密碼',
+        email
+      });
     }
+
+    // Passport 登入驗證
+    passport.authenticate('local', (err, user, info) => {
+      // 系統錯誤
+      if (err) {
+        return next(err);
+      }
+      // 帳號或密碼錯誤
+      if (!user) {
+        return res.render('login', {
+          error: info?.message || '帳號或密碼輸入錯誤！',
+          email
+        });
+      }
+      // 驗證成功，建立登入 Session
+      req.logIn(user, (err) => {
+        if (err) {
+          return next(err);
+        }
+        return res.redirect('/');
+      });
+    })(req, res, next); // 執行 middleware
   },
   // 註冊
   // 拿申請表
@@ -39,18 +66,30 @@ const userController = {
     try {
       // 接收註冊表單資料
       const { email, name, phone, password, confirmPassword } = req.body;
+      const formData = { email, name, phone };
       // 必填驗證
       if (!email || !name || !phone || !password || !confirmPassword) {
         return res.render('register', {
-          error: '所有欄位皆為必填'
+          error: '所有欄位皆為必填',
+          formData
         });
       }
       // 確認密碼一致
       if (password !== confirmPassword) {
         return res.render('register', {
-          error: '兩次密碼輸入不一致'
+          error: '兩次密碼輸入不一致',
+          formData
         })
       };
+      // 密碼格式驗證（至少 8 碼英、數混合，英文不限大小寫）
+      const passwordRegex = /^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}$/;
+      if (!passwordRegex.test(password)) {
+        return res.render('register', {
+          error: '密碼須為至少 8 碼的英文與數字混合，英文大小寫皆可',
+          formData
+        });
+
+      }
       // 檢查使用者是否已經註冊
       const user = await User.findOne({
         where: { email }
@@ -59,7 +98,8 @@ const userController = {
       if (user) {
         console.log('User 已經存在');
         return res.render('register', {
-          error: '此 Email 已註冊'
+          error: '此 Email 已註冊',
+          formData
         });
       }
       // 用 bcrypt 處理密碼
