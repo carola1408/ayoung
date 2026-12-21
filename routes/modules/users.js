@@ -24,5 +24,8 @@ router.get(
 router.post(
   '/register',
   userController.postRegister);
+
+// 登出
+router.post('/logout', userController.postLogout);
 // 匯出路由器
 module.exports = router;

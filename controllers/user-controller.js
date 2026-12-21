@@ -79,6 +79,15 @@ const userController = {
       next(err);
     }
   },
+  // 登出
+  postLogout: (req, res, next) => {
+    req.logout((err) => {
+      if (err) {
+        return next(err);
+      }
+      return res.redirect('/');
+    });
+  }
 
 };
 
