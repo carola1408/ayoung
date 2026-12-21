@@ -10,6 +10,7 @@ const { engine } = require('express-handlebars');
 // 引入套件 method-override
 const methodOverride = require('method-override');
 const db = require('./config/mongoose');
+const cookieParser = require('cookie-parser');
 const app = express();
 
 
@@ -37,6 +38,7 @@ app.use(session({
 
 // 掛載套件
 app.use(flash());
+app.use(cookieParser());
 // 購物車 Badge
 app.use((req, res, next) => {
   // 從 Session 取得 購物車資料

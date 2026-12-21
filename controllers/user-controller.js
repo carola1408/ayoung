@@ -9,9 +9,11 @@ const userController = {
   // 登入
   getLogin: async (req, res, next) => {
     try {
+      const rememberedEmail = req.cookies?.rememberedEmail || '';
       res.render('login', {
-        error: null,
-        email: ''
+        email: rememberedEmail,
+        rememberMe: Boolean(rememberedEmail),
+        error: null
       }
       );
     } catch (err) {
@@ -22,7 +24,7 @@ const userController = {
   // 登入表單送出
   postLogin: (req, res, next) => {
     // 取得登入表單資料
-    const { email, password } = req.body;
+    const { email, password, rememberMe } = req.body;
 
     // 必填欄位驗證
     if (!email || !password) {
@@ -50,6 +52,16 @@ const userController = {
       req.logIn(user, (err) => {
         if (err) {
           return next(err);
+        }
+        if (rememberMe) {
+          res.cookie('rememberedEmail', email, {
+            maxAge: 30 * 24 * 60 * 60 * 1000,
+            httpOnly: true,
+            sameSite: 'lax',
+            secure: process.env.NODE_ENV === 'production'
+          });
+        } else {
+          res.clearCookie('rememberedEmail');
         }
         return res.redirect('/');
       });
