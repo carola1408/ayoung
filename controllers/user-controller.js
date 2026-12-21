@@ -9,7 +9,11 @@ const userController = {
   // 登入
   getLogin: async (req, res, next) => {
     try {
-      res.render('login');
+      res.render('login', {
+        error: null,
+        email: ''
+      }
+      );
     } catch (err) {
       console.error(err);
       next(err);

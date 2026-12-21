@@ -6,6 +6,12 @@
           <h1 class="text-center mb-4">
             會員登入
           </h1>
+          {{!-- 錯誤訊息提醒 --}}
+          {{#if error}}
+          <div class="alert alert-danger" role="alert">
+            {{error}}
+          </div>
+          {{/if}}
           <form action="/users/login" method="POST">
             <div class="mb-3">
               <label for="email" class="form-label">
