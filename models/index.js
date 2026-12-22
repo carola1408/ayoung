@@ -26,8 +26,21 @@ fs
       file.indexOf('.test.js') === -1
     );
   })
+  // .forEach(file => {
+  //   const model = require(path.join(__dirname, file))(sequelize, Sequelize.DataTypes);
+  //   db[model.name] = model;
+  // });
   .forEach(file => {
-    const model = require(path.join(__dirname, file))(sequelize, Sequelize.DataTypes);
+
+    console.log('Loading model:', file);
+
+    const model = require(
+      path.join(__dirname, file)
+    )(
+      sequelize,
+      Sequelize.DataTypes
+    );
+
     db[model.name] = model;
   });
 

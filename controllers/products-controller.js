@@ -1,4 +1,4 @@
-const Product = require('../models/product')
+const Product = require('../mongo-models/product')
 const productController = {
   //全部商品
   getProducts: async (req, res) => {
