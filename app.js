@@ -2,7 +2,8 @@
 const express = require('express');
 const flash = require('connect-flash')
 const session = require('express-session');
-const MongoStore = require('connect-mongo');
+const connectMongo = require('connect-mongo');
+const MongoStore = connectMongo.MongoStore || connectMongo.default || connectMongo;
 const usePassport = require('./config/passport');
 const routes = require('./routes');
 const handlebarsHelpers = require('./helpers/handlebars-helpers')
