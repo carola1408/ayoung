@@ -10,6 +10,7 @@ const { engine } = require('express-handlebars');
 // 引入套件 method-override
 const methodOverride = require('method-override');
 const db = require('./config/mongoose');
+const { mysqlPool } = require('./config/mysql');
 const cookieParser = require('cookie-parser');
 const app = express();
 // 環境變數
@@ -71,9 +72,65 @@ app.use(routes);
 
 
 // 啟動伺服器
-app.listen(port, () => {
-  console.info(`App is running on port ${port}`)
+let server;
+async function startServer() {
+  await db.connectMongo();
+  if (process.env.MYSQL_URL) {
+    const conn = await mysqlPool.getConnection();
+    conn.release();
+  }
+  server = app.listen(port, () => {
+    console.info(`App is running on port ${port}`);
+  });
+}
+
+startServer().catch((err) => {
+  console.error('Server startup failed', err);
+  process.exit(1);
 });
+
+// 優雅關閉（避免 Railway 重啟時殘留連線）
+let isShuttingDown = false;
+
+const shutdown = async (signal) => {
+  if (isShuttingDown) return;
+  isShuttingDown = true;
+  console.info(`Received ${signal}, closing connections...`);
+
+  // 1. 保底機制：超過 8 秒強制結束，避免被 Railway 直接 SIGKILL 而沒關 DB
+  const forceExit = setTimeout(() => {
+    console.error('Forced shutdown due to timeout');
+    process.exit(1);
+  }, 8000);
+  forceExit.unref();
+
+  const closeDbs = async () => {
+    try {
+      await db.closeMongo();
+      if (process.env.MYSQL_URL && mysqlPool) {
+        await mysqlPool.end();
+      }
+      console.info('All connections closed cleanly.');
+      process.exit(0);
+    } catch (err) {
+      console.error('Error during DB shutdown:', err);
+      process.exit(1);
+    }
+  };
+
+  if (server) {
+    server.close(() => {
+      closeDbs();
+    });
+    // 2. Node 18.2+ 內建：強制切斷閒置的 Keep-Alive 連線，加速 server.close() 完成
+    server.closeIdleConnections?.();
+  } else {
+    await closeDbs();
+  }
+};
+
+process.on('SIGTERM', () => shutdown('SIGTERM'));
+process.on('SIGINT', () => shutdown('SIGINT'));
 
 // 匯出路由器
 module.exports = app
