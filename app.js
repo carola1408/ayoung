@@ -2,6 +2,7 @@
 const express = require('express');
 const flash = require('connect-flash')
 const session = require('express-session');
+const MongoStore = require('connect-mongo');
 const usePassport = require('./config/passport');
 const routes = require('./routes');
 const handlebarsHelpers = require('./helpers/handlebars-helpers')
@@ -16,7 +17,7 @@ const app = express();
 
 //設定 port
 const port = process.env.PORT || 3000;
-const SESSION_SECRET = 'secret'
+const SESSION_SECRET = process.env.SESSION_SECRET || 'secret'
 
 // 註冊 Handlebars 樣板引擎，並指定副檔名為 .hbs
 app.engine('hbs', engine({ defaultLayout: 'main', extname: '.hbs', helpers: handlebarsHelpers }));
