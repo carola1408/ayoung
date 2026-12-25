@@ -30,10 +30,21 @@ app.use(express.urlencoded({ extended: true }));
 // 使用 method-override
 app.use(methodOverride('_method'));
 // Session
+app.set('trust proxy', 1); // Railway 反向代理下，若 cookie 設 secure: true 必加
 app.use(session({
-  secret: SESSION_SECRET,
+  secret: process.env.SESSION_SECRET,
   resave: false,
-  saveUninitialized: false
+  saveUninitialized: false,
+  store: MongoStore.create({
+    mongoUrl: process.env.MONGODB_URI,
+    ttl: 14 * 24 * 60 * 60 // 14 天
+  }),
+  cookie: {
+    httpOnly: true,
+    sameSite: 'lax',
+    secure: process.env.NODE_ENV === 'production',
+    maxAge: 14 * 24 * 60 * 60 * 1000
+  }
 }));
 
 // 掛載套件
@@ -42,17 +53,14 @@ app.use(cookieParser());
 // 購物車 Badge
 app.use((req, res, next) => {
   // 從 Session 取得 購物車資料
-  const cart = req.session.cart || []
+  const cart = req.session?.cart || [];
   // 計算購物車總數量
-  const cartCount = cart.reduce(
-    (sum, item) => sum + item.quantity,
-    0
-  );
+  const cartCount = cart.reduce((sum, item) => sum + (Number(item.quantity) || 0), 0);
   // 提供給所有 hbs 使用
   res.locals.cartCount = cartCount;
   // 訊息
-  res.locals.success_messages = req.flash('success_messages')  // 設定 success_msg 訊息
-  res.locals.error_messages = req.flash('error_messages')  // 設定 warning_msg 訊息
+  res.locals.success_messages = req.flash ? req.flash('success_messages') : [];  // 設定 success_msg 訊息
+  res.locals.error_messages = req.flash ? req.flash('error_messages') : [];  // 設定 warning_msg 訊息
   // 繼續執行下一個 Middleware 或 Controller
   next();
 })
