@@ -12,11 +12,13 @@ const methodOverride = require('method-override');
 const db = require('./config/mongoose');
 const cookieParser = require('cookie-parser');
 const app = express();
-
+// 環境變數
+require('dotenv').config();
 
 //設定 port
 const port = process.env.PORT || 3000;
-const SESSION_SECRET = 'secret'
+// 從環境變數取得 Session Secret
+const SESSION_SECRET = process.env.SESSION_SECRET;
 
 // 註冊 Handlebars 樣板引擎，並指定副檔名為 .hbs
 app.engine('hbs', engine({ defaultLayout: 'main', extname: '.hbs', helpers: handlebarsHelpers }));
