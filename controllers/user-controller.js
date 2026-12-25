@@ -28,7 +28,6 @@ const userController = {
 
     // 必填欄位驗證
     if (!email || !password) {
-      // 修正 1：'login' 後面改成逗號
       return res.render('login', {
         error: '請輸入帳號與密碼',
         email
@@ -49,7 +48,7 @@ const userController = {
         });
       }
       // 驗證成功，建立登入 Session
-      req.logIn(user, (err) => {
+      req.logIn(user, { keepSessionInfo: true }, (err) => {
         if (err) {
           return next(err);
         }
