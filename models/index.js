@@ -10,9 +10,26 @@ const config = require(__dirname + '/../config/config.json')[env];
 const db = {};
 
 let sequelize;
-if (config.use_env_variable) {
-  sequelize = new Sequelize(process.env[config.use_env_variable], config);
+// if (config.use_env_variable) {
+//   sequelize = new Sequelize(process.env[config.use_env_variable], config);
+// } else {
+//   sequelize = new Sequelize(config.database, config.username, config.password, config);
+// }
+const connectionUrl =
+  process.env.MYSQL_URL ||
+  process.env.DATABASE_URL ||
+  config.url;
+if (connectionUrl) {
+  sequelize = new Sequelize(connectionUrl, {
+    ...config,
+    dialect: config.dialect || 'mysql',
+  });
 } else {
+  if (!config.database || !config.username) {
+    throw new Error(
+      `Missing DB config for env "${env}". Set MYSQL_URL (or DATABASE_URL) or configure config/config.json.`
+    );
+  }
   sequelize = new Sequelize(config.database, config.username, config.password, config);
 }
 
