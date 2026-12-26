@@ -15,14 +15,21 @@ let sequelize;
 // } else {
 //   sequelize = new Sequelize(config.database, config.username, config.password, config);
 // }
-const connectionUrl =
-  process.env.MYSQL_URL ||
-  process.env.DATABASE_URL ||
-  config.url;
+const {
+  url,
+  host,
+  port,
+  database,
+  username,
+  password,
+  use_env_variable,
+  ...safeConfig
+} = config || {};
+
 if (connectionUrl) {
   sequelize = new Sequelize(connectionUrl, {
-    ...config,
-    dialect: config.dialect || 'mysql',
+    ...safeConfig,
+    dialect: safeConfig.dialect || 'mysql',
   });
 } else {
   if (!config.database || !config.username) {
