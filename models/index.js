@@ -6,15 +6,9 @@ const Sequelize = require('sequelize');
 const process = require('process');
 const basename = path.basename(__filename);
 const env = process.env.NODE_ENV || 'development';
-const config = require(__dirname + '/../config/config.json')[env];
+const config = require(path.join(__dirname, '/../config/config.json'))[env] || {};
 const db = {};
 
-let sequelize;
-// if (config.use_env_variable) {
-//   sequelize = new Sequelize(process.env[config.use_env_variable], config);
-// } else {
-//   sequelize = new Sequelize(config.database, config.username, config.password, config);
-// }
 const {
   url,
   host,
@@ -24,7 +18,15 @@ const {
   password,
   use_env_variable,
   ...safeConfig
-} = config || {};
+} = config;
+
+const connectionUrl =
+  process.env.MYSQL_URL ||
+  process.env.DATABASE_URL ||
+  (use_env_variable && process.env[use_env_variable]) ||
+  url;
+
+let sequelize;
 
 if (connectionUrl) {
   sequelize = new Sequelize(connectionUrl, {
@@ -32,17 +34,16 @@ if (connectionUrl) {
     dialect: safeConfig.dialect || 'mysql',
   });
 } else {
-  if (!config.database || !config.username) {
+  if (!database || !username) {
     throw new Error(
       `Missing DB config for env "${env}". Set MYSQL_URL (or DATABASE_URL) or configure config/config.json.`
     );
   }
-  sequelize = new Sequelize(config.database, config.username, config.password, config);
+  sequelize = new Sequelize(database, username, password, config);
 }
 
-fs
-  .readdirSync(__dirname)
-  .filter(file => {
+fs.readdirSync(__dirname)
+  .filter((file) => {
     return (
       file.indexOf('.') !== 0 &&
       file !== basename &&
@@ -50,25 +51,13 @@ fs
       file.indexOf('.test.js') === -1
     );
   })
-  // .forEach(file => {
-  //   const model = require(path.join(__dirname, file))(sequelize, Sequelize.DataTypes);
-  //   db[model.name] = model;
-  // });
-  .forEach(file => {
-
+  .forEach((file) => {
     console.log('Loading model:', file);
-
-    const model = require(
-      path.join(__dirname, file)
-    )(
-      sequelize,
-      Sequelize.DataTypes
-    );
-
+    const model = require(path.join(__dirname, file))(sequelize, Sequelize.DataTypes);
     db[model.name] = model;
   });
 
-Object.keys(db).forEach(modelName => {
+Object.keys(db).forEach((modelName) => {
   if (db[modelName].associate) {
     db[modelName].associate(db);
   }
