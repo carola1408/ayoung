@@ -48,11 +48,16 @@ const userController = {
           email
         });
       }
+      // 登入前先備份購物車
+      const cart = req.session.cart ? structuredClone(req.session.cart) : []
       // 驗證成功，建立登入 Session
       req.logIn(user, (err) => {
         if (err) {
           return next(err);
         }
+        // 登入成功後還原購物車
+        req.session.cart = cart;
+        // 記住帳號
         if (rememberMe) {
           res.cookie('rememberedEmail', email, {
             maxAge: 30 * 24 * 60 * 60 * 1000,
@@ -63,7 +68,13 @@ const userController = {
         } else {
           res.clearCookie('rememberedEmail');
         }
-        return res.redirect('/');
+        // 確保 Session 儲存成功後再跳轉
+        req.session.save((err) => {
+          if (err) {
+            return next(err)
+          }
+          return res.redirect('/');
+        });
       });
     })(req, res, next); // 執行 middleware
   },
