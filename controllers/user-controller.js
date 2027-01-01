@@ -25,13 +25,16 @@ const userController = {
   postLogin: (req, res, next) => {
     // 取得登入表單資料
     const { email, password, rememberMe } = req.body;
+    // 判斷是否勾選記住帳號
+    const isRemembered = rememberMe === 'on';
 
     // 必填欄位驗證
     if (!email || !password) {
       // 修正 1：'login' 後面改成逗號
       return res.render('login', {
         error: '請輸入帳號與密碼',
-        email
+        email: isRemembered ? email : '',
+        rememberMe: isRemembered
       });
     }
 
@@ -45,7 +48,8 @@ const userController = {
       if (!user) {
         return res.render('login', {
           error: info?.message || '帳號或密碼輸入錯誤！',
-          email
+          email: isRemembered ? email : '',
+          rememberMe: isRemembered
         });
       }
       // 登入前先備份購物車
@@ -58,7 +62,7 @@ const userController = {
         // 登入成功後還原購物車
         req.session.cart = cart;
         // 記住帳號
-        if (rememberMe) {
+        if (isRemembered) {
           res.cookie('rememberedEmail', email, {
             maxAge: 30 * 24 * 60 * 60 * 1000,
             httpOnly: true,
@@ -66,7 +70,12 @@ const userController = {
             secure: process.env.NODE_ENV === 'production'
           });
         } else {
-          res.clearCookie('rememberedEmail');
+          // 取消記住帳號，清除 Cookie
+          res.clearCookie('rememberedEmail', {
+            httpOnly: true,
+            sameSite: 'lax',
+            secure: process.env.NODE_ENV === 'production'
+          });
         }
         // 確保 Session 儲存成功後再跳轉
         req.session.save((err) => {
@@ -100,6 +109,14 @@ const userController = {
           error: '所有欄位皆為必填',
           formData
         });
+      }
+      // Email 格式驗證
+      const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
+      if (!emailRegex.test(email)) {
+        return res.render('register', {
+          error: 'Email 格式不正確',
+          formData
+        })
       }
       // 確認密碼一致
       if (password !== confirmPassword) {
